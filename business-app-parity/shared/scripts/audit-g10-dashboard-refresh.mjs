@@ -4,6 +4,7 @@
  * Synthetic focus/visibility events are not a physical iPhone or hosted benchmark.
  */
 import assert from 'node:assert/strict';
+import {assertLocalAuditFixture} from './audit-g10-local-fixture.mjs';
 export const FEEDS=Object.freeze(['/api/tasks','/api/dashboard-yard-signs','/api/door-knocking/followups','/api/dashboard-review-checks','/api/payment-closeouts']);
 export function createFeedTracker(origin,now=()=>performance.now()){
   const active=new Map();
@@ -33,10 +34,9 @@ export function createFeedTracker(origin,now=()=>performance.now()){
   }
   return {begin,response,end,report};
 }
-export async function exerciseDashboardRefreshBurst({page,check}){
+export async function exerciseDashboardRefreshBurst({page,check,fixtureOrigin}){
   const url=new URL(page.url());
-  assert.equal(url.protocol,'http:');
-  assert.ok(['127.0.0.1','localhost','[::1]'].includes(url.hostname),'Refuse hosted app');
+  assertLocalAuditFixture(url,fixtureOrigin);
   assert.equal(await page.locator('.app-shell[data-app-ready="true"]').count(),1,'Authenticated synthetic owner required');
   assert.ok(await page.locator('.dashboard-view').isVisible(),'Existing Home fixture required');
   assert.equal(await page.evaluate(()=>document.visibilityState),'visible');
