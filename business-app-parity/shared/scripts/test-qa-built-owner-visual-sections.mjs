@@ -5,7 +5,7 @@
  * customer records, providers, screenshots, publishing, or site writes.
  * Navigation is exercised using real app buttons and React view transitions.
  */
-export async function exerciseBuiltOwnerVisualSections({page,check}){
+export async function exerciseBuiltOwnerVisualSections({page,check,afterTransition}){
   const originalViewport=page.viewportSize();
   const originalTheme=await page.locator('html').getAttribute('data-theme');
   const sections=[
@@ -76,6 +76,8 @@ export async function exerciseBuiltOwnerVisualSections({page,check}){
             check(state.activeBottom.length===1&&state.activeBottom[0].includes(label),
               'Actual mobile '+at+' has one accessible selected bottom-navigation item');
           }
+          // Optional instrumentation barrier: finish observing this click before the next.
+          if(afterTransition)await afterTransition({label,width,height,theme});
         }
       }
     }
