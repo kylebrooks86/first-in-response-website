@@ -4,6 +4,7 @@
  * local runner only. Not a standalone hosted or physical iPhone benchmark.
  */
 import assert from 'node:assert/strict';
+import {assertLocalAuditFixture} from './audit-g10-local-fixture.mjs';
 import {exerciseBuiltOwnerVisualSections} from './test-qa-built-owner-visual-sections.mjs';
 
 export function percentile(values,p){
@@ -20,10 +21,8 @@ export function summarize(samples,expected=54){
     reviewRequired:samples.length!==expected||values.length!==expected||p95===null||p95>500||Math.max(...values)>1000};
 }
 
-export async function exerciseTimedOwnerVisualSections({page,check}){
-  const origin=new URL(page.url());
-  assert.equal(origin.protocol,'http:','Only disposable HTTP loopback allowed');
-  assert.ok(['127.0.0.1','localhost','[::1]'].includes(origin.hostname),'Refuse hosted app');
+export async function exerciseTimedOwnerVisualSections({page,check,fixtureOrigin}){
+  assertLocalAuditFixture(new URL(page.url()),fixtureOrigin);
   assert.equal(await page.locator('.app-shell[data-app-ready="true"]').count(),1,'Authenticated built owner fixture required');
   await page.evaluate(()=>{
     if(window.__fireG10Timing)throw Error('Timing probe already active');
