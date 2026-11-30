@@ -1,3 +1,9 @@
+## Nov30 — Gate 9 original numbered reconciliation complete
+
+Recovered owner approvals at Nov29 03:45:45 and 04:02:39 UTC (Nov28 CST) for G9-05/06/10. Acer baseline records acceptance-file SHA256 values; contents not independently retrieved. [Master checklist](https://github.com/kylebrooks86/first-in-response-website/commit/b10e3f47eee592b0bb80c0f182f36f2c79b74874) now exactly 87/95; G9 11/11 scoped, nine formal gates, eight remaining original rows all Gate 10 (02/03/06/07/08/09/10/12). Earlier 88/95 report remains one row unreconciled. No new test, payment, authorization or deployment. Existing unverified hosted async/failed refund/reordered cases remain. Latest final private source 20e74975de8eaa6c965ca5ee47b97c860f58efe7 owner-observed remote equality; connector access unavailable. Final compiled artifact seal and protected QA-only candidate verification next; no source retransmission or repeat accepted tests. NEW LIVE DARK, Job #0001 reserved.
+
+---
+
 ## Nov30 — five prior acceptance rows synchronized, source transfer complete
 
 Master checklist [db31aa8](https://github.com/kylebrooks86/first-in-response-website/commit/db31aa844fdcbac55368e45909c5137cb1668cff) now records recovered owner scoped G9-07/08/09/11 and G10-01; 84/95 numbered rows versus prior reported 88/95, 9/10 formal gates. No new hosted evidence or fresh owner approval claimed. G9-05/06/10 original acceptance receipts remain to be recovered. Hosted async/failed refund/reordered-event cases remain unverified. Existing [final candidate evidence manifest](release/FIRE_G10_FINAL_CANDIDATE_MANIFEST_20261130.md) and owner-observed private main commit 20e74975de8eaa6c965ca5ee47b97c860f58efe7 retained; no repeated transfer, comparison, or older executable overwrite. Final compiled build/asset seal and exact target release decision still outstanding. No merge, deploy, migration, payments or public launch. NEW LIVE DARK; Job #0001 reserved.
