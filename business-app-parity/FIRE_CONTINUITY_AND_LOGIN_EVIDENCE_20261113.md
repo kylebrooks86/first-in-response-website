@@ -1,3 +1,9 @@
+## Nov30 — five prior acceptance rows synchronized, source transfer complete
+
+Master checklist [db31aa8](https://github.com/kylebrooks86/first-in-response-website/commit/db31aa844fdcbac55368e45909c5137cb1668cff) now records recovered owner scoped G9-07/08/09/11 and G10-01; 84/95 numbered rows versus prior reported 88/95, 9/10 formal gates. No new hosted evidence or fresh owner approval claimed. G9-05/06/10 original acceptance receipts remain to be recovered. Hosted async/failed refund/reordered-event cases remain unverified. Existing [final candidate evidence manifest](release/FIRE_G10_FINAL_CANDIDATE_MANIFEST_20261130.md) and owner-observed private main commit 20e74975de8eaa6c965ca5ee47b97c860f58efe7 retained; no repeated transfer, comparison, or older executable overwrite. Final compiled build/asset seal and exact target release decision still outstanding. No merge, deploy, migration, payments or public launch. NEW LIVE DARK; Job #0001 reserved.
+
+---
+
 ## Nov30 — private source remote identity owner evidence
 
 Owner Acer terminal evidence: private repository `fire-business-app-private`, branch `main`, local HEAD and `git ls-remote --exit-code origin refs/heads/main` both `20e74975de8eaa6c965ca5ee47b97c860f58efe7`; clean `git status --short`. Prior comparison 18 exact bytes + 803 line-ending-only differences, zero other differences. This resolves the previously missing owner remote identity subproof for G10-02; not independent connector access, exhaustive tree attestation or final release approval. Private source connector returned 404 on attempted package.json retrieval; repository access/path cause not established. Preserve source custody and earlier tests; no repeat owner comparison. Reported 88/95 and 9/10; exact checklist reconciliation remains pending. No runtime, merge, deployment, payment or provider changes. NEW LIVE DARK, Job #0001 reserved.
