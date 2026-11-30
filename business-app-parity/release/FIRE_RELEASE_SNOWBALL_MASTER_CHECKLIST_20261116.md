@@ -1,3 +1,9 @@
+## Nov30 — prior scoped Gate 9 approvals reconciled (documentation only)
+
+Five previously accepted rows now synchronized: G9-07/08/09/11 and G10-01, based on recovered Nov28 CST owner acceptance and existing formal gate records. This increases the actual numbered board from 79/95 to 84/95, not the previously reported 88/95. G9-05/06/10 individual original receipts and remaining G10 acceptance dispositions require reconciliation. No new hosted payment or launch evidence. [Final candidate manifest](FIRE_G10_FINAL_CANDIDATE_MANIFEST_20261130.md); private source remote equality [receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7290585649). NEW LIVE DARK, Job #0001 reserved. No executable changes or provider operations.
+
+---
+
 ## Nov30 — recovered owner acceptance reconciliation (partial)
 
 Recovered prior owner approvals for G6-10, G10-04 (scoped) and G10-11 (retention only). Reported Nov29 total 88/95 and 9/10 retained; Gate 9 owner acceptance recovered, but exact individual G9-05/06/10 dispositions and fourth G10 row require original receipts before changing their boxes. Final build PASS and 869 cumulative assertions: #issuecomment-7288681415; source ZIP custody #issuecomment-7288874700. No new deployment or authorization. NEW LIVE DARK; Job #0001 reserved.
@@ -2085,15 +2091,15 @@ Status at creation: 2026-11-16/17 CST. **FORMAL ACCEPTANCE 4/10**: Gates G1/G2/G
 - [x] **G9-04** — Only on approval, create/verify one inactive TEST Worker version at 0% and independently read back actual modules, assets, D1, secrets names and traffic (no blind retry). **Accepted Nov 24: [actual cumulative evidence](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7141103939).**
 - [ ] **G9-05** — Obtain separate exact approval for protected TEST activation and synthetic transactions/refunds; do not alter live-mode or the legacy production payment system. **Nov25: exact TEST plan and synthetic amounts owner-approved; separate actual version-specific activation approval remains required.** [Owner authorization](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7172448201).
 - [ ] **G9-06** — Generate fresh genuine TEST Checkout/deposit (50%) and balance/tip scenarios and check resulting customer invoice/job/payment ledger at exact cents.
-- [ ] **G9-07** — Verify authentic Stripe-signed webhook delivery/HMAC to exact TEST hosted route, including all configured Checkout success/async failure/async success events.
-- [ ] **G9-08** — Verify refund.created/refund.updated/refund.failed, partial principal/tip refunds, status transitions and no double-credit after final provider state.
-- [ ] **G9-09** — Prove duplicate/reordered/late/invalid-signature webhook fail-closed behavior and durable idempotent D1 records under the actual hosted TEST app.
+- [x] **G9-07** — Verify authentic Stripe-signed webhook delivery/HMAC to exact TEST hosted route, including all configured Checkout success/async failure/async success events. **Recovered Nov28 CST owner scoped acceptance:** accepted existing evidence only; hosted async event cases not established and retained for final audit. No new signed delivery evidence claimed.
+- [x] **G9-08** — Verify refund.created/refund.updated/refund.failed, partial principal/tip refunds, status transitions and no double-credit after final provider state. **Recovered Nov28 CST owner scoped acceptance:** accepted existing refund evidence only; hosted failed-refund and unverified lifecycle cases retained for final audit. No new provider refund claimed.
+- [x] **G9-09** — Prove duplicate/reordered/late/invalid-signature webhook fail-closed behavior and durable idempotent D1 records under the actual hosted TEST app. **Recovered Nov28 CST owner scoped acceptance:** accepted existing idempotency evidence only; unverified hosted reordered-event cases retained for final audit. No new hosted event replay claimed.
 - [ ] **G9-10** — Reconcile each new TEST provider event to one independent FIRE D1 payment/refund journal and invoice/customer/job ownership; preserve redacted receipts.
-- [ ] **G9-11** — Confirm TEST secrets/routes never touch LIVE Stripe; sign off Gate 9 only after fresh signed provider events and actual FIRE ledger evidence.
+- [x] **G9-11** — Confirm TEST secrets/routes never touch LIVE Stripe; sign off Gate 9 only after fresh signed provider events and actual FIRE ledger evidence. **Recovered Nov28 CST owner formal scoped Gate 9 acceptance:** existing TEST-only scope and accepted payment evidence retained; no LIVE Stripe, deployment or launch authorization. Unverified hosted async/failed-refund/reordered cases retained.
 
 ### H. Gate 10 — exact owner-approved protected release, no premature legacy retirement
 
-- [ ] **G10-01** — Get formal signed acceptance on Gates 4, 5, 6, 7 and 9 while retaining G1/G2/G3/G8; do not manufacture gate closure from counts of green source jobs.
+- [x] **G10-01** — Get formal signed acceptance on Gates 4, 5, 6, 7 and 9 while retaining G1/G2/G3/G8; do not manufacture gate closure from counts of green source jobs. **Reconciled prior formal scoped owner approvals:** G4/G5/G6/G7 recorded in this checklist; Nov28 CST G9 formal scoped acceptance recovered from prior owner conversation. G1/G2/G3/G8 retained. This is reconciliation only; final audit and Gate10 approval remain separate.
 - [ ] **G10-02** — Freeze the final immutable Git SHA, merged/target branch decision, reproducible build hash, tested code/asset manifest and protected release candidate.
 - [ ] **G10-03** — Compare QA, STAGING, DR and NEW LIVE against the full QA-master feature/visual/mobile inventory, rates/discounts/payments/communication/backup; resolve actual release defects.
 - [x] **G10-04** — Seal backups, exact D1 identities and latest application records/photos, routing/auth mode, rollback provenance and tested restoration procedures before traffic changes. **Recovered owner acceptance:** Nov29 owner explicitly accepted scoped backup/recovery evidence; refresh recovery points before traffic changes.
