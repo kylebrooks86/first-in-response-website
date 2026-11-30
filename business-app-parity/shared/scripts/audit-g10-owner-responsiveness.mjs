@@ -50,7 +50,7 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
       const view=document.querySelector(selectors[pending.label]);
       const r=view?.getBoundingClientRect();
       const visible=Boolean(r&&r.width>0&&r.height>0&&getComputedStyle(view).visibility!=='hidden'&&getComputedStyle(view).display!=='none');
-      if(selected.length===1&&selected[0].textContent.trim()===pending.label&&visible){
+      if(selected.length===1&&selected[0].querySelector('span')?.textContent.trim()===pending.label&&visible){
         if(pending.seen){finish('observed',elapsed);return;}
         pending.seen=true;
       }else pending.seen=false;
@@ -58,7 +58,7 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
     };
     const onClick=event=>{
       const b=event.target instanceof Element?event.target.closest('.sidebar nav button,.bottom-nav button'):null;
-      const label=b?.textContent.trim();
+      const label=b?.querySelector('span')?.textContent.trim();
       if(!label||!Object.hasOwn(selectors,label))return;
       if(pending){cancelAnimationFrame(frame);finish('interrupted');}
       pending={label,start:performance.now(),width:innerWidth,theme:document.documentElement.dataset.theme||'unknown',seen:false};
