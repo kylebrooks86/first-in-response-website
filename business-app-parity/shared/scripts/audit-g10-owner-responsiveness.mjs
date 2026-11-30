@@ -33,14 +33,14 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
     const samples=[],longTasks=[];
     let pending=null,frame=0,observer=null;
     const begin=performance.now();
-    const supported=PerformanceObserver.supportedEntryTypes?.includes('longtask')===true;
+    const supported=typeof PerformanceObserver==='function'&&PerformanceObserver.supportedEntryTypes?.includes('longtask')===true;
     if(supported){
       observer=new PerformanceObserver(list=>{for(const e of list.getEntries())if(e.startTime>=begin)longTasks.push(e.duration);});
       observer.observe({type:'longtask',buffered:false});
     }
     const finish=(status,ms=null)=>{
       if(!pending)return;
-      const {label,width,theme}=pending;samples.push({label,width,theme,status,ms});pending=null;
+      const {label,width,height,theme}=pending;samples.push({label,width,height,theme,status,ms});pending=null;
     };
     const tick=()=>{
       if(!pending)return;
@@ -61,11 +61,12 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
       const label=b?.querySelector('span')?.textContent.trim();
       if(!label||!Object.hasOwn(selectors,label))return;
       if(pending){cancelAnimationFrame(frame);finish('interrupted');}
-      pending={label,start:performance.now(),width:innerWidth,theme:document.documentElement.dataset.theme||'unknown',seen:false};
+      pending={label,start:performance.now(),width:innerWidth,height:innerHeight,theme:document.documentElement.dataset.theme||'unknown',seen:false};
       frame=requestAnimationFrame(tick);
     };
     document.addEventListener('click',onClick,true);
     window.__fireG10Timing={
+      completedCount:()=>samples.length,
       stop(){
         document.removeEventListener('click',onClick,true);cancelAnimationFrame(frame);finish('interrupted');
         if(observer){for(const e of observer.takeRecords())if(e.startTime>=begin)longTasks.push(e.duration);observer.disconnect();}
@@ -74,18 +75,28 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
     };
   });
   let result;
+  const expected=[];
   try{
     // Existing visual assertions and navigation, not another full audit loop.
-    await exerciseBuiltOwnerVisualSections({page,check});
+    // A fast test runner may otherwise click the next item before the two-frame
+    // observation finishes. Wait for this exact observation, not a fixed delay.
+    await exerciseBuiltOwnerVisualSections({page,check,afterTransition:async target=>{
+      expected.push(target);
+      await page.waitForFunction(count=>window.__fireG10Timing.completedCount()>=count,expected.length,{timeout:13000});
+    }});
   }finally{
     result=await page.evaluate(()=>{const data=window.__fireG10Timing.stop();delete window.__fireG10Timing;return data;});
   }
   const totals=summarize(result.samples);
+  const matchedMatrix=expected.length===54&&result.samples.length===54&&expected.every((target,i)=>{
+    const sample=result.samples[i];
+    return sample.label===target.label&&sample.width===target.width&&sample.height===target.height&&sample.theme===target.theme;
+  });
   const report={scope:'local authenticated synthetic Chromium; click to two visible animation frames; NOT INP or data-ready timing',
-    ...totals,samples:result.samples,longTasks:result.longTasks===null?null:{count:result.longTasks.length,maxMs:result.longTasks.length?Math.round(Math.max(...result.longTasks)*10)/10:0}};
+    ...totals,matchedMatrix,reviewRequired:totals.reviewRequired||!matchedMatrix,samples:result.samples,longTasks:result.longTasks===null?null:{count:result.longTasks.length,maxMs:result.longTasks.length?Math.round(Math.max(...result.longTasks)*10)/10:0}};
   console.log('FIRE_G10_RESPONSIVENESS '+JSON.stringify(report));
   // Missing timing coverage is a test failure; budget exceedance is an explicit
   // review flag, not a flaky universal CI hard threshold.
-  check(totals.observed===54&&totals.incomplete===0&&result.samples.length===54,'All 54 existing navigation transitions have timing observations');
+  check(totals.observed===54&&totals.incomplete===0&&matchedMatrix,'All 54 existing navigation transitions have matching timing observations');
   return report;
 }
