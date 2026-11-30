@@ -59,8 +59,8 @@ export async function exerciseTimedOwnerVisualSections({page,check}){
     const onClick=event=>{
       const b=event.target instanceof Element?event.target.closest('.sidebar nav button,.bottom-nav button'):null;
       const label=b?.textContent.trim();
-      if(pending){cancelAnimationFrame(frame);finish('interrupted');}
       if(!label||!Object.hasOwn(selectors,label))return;
+      if(pending){cancelAnimationFrame(frame);finish('interrupted');}
       pending={label,start:performance.now(),width:innerWidth,theme:document.documentElement.dataset.theme||'unknown',seen:false};
       frame=requestAnimationFrame(tick);
     };
