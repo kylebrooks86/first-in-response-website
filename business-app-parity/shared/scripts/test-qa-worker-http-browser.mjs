@@ -244,7 +244,12 @@ try{
 
  check(true,'Entire built Business App renders authenticated SSR and client hydration on iPhone viewport');
  await exerciseBuiltOwnerVisualHome({page,check});
- await exerciseBuiltOwnerVisualSections({page,check});
+ if(process.argv.includes('--g10-responsiveness')){
+   const {exerciseTimedOwnerVisualSections}=await import('./audit-g10-owner-responsiveness.mjs');
+   const {exerciseDashboardRefreshBurst}=await import('./audit-g10-dashboard-refresh.mjs');
+   await exerciseTimedOwnerVisualSections({page,check,fixtureOrigin:origin});
+   await exerciseDashboardRefreshBurst({page,check,fixtureOrigin:origin});
+ }else await exerciseBuiltOwnerVisualSections({page,check});
  await exerciseBuiltJobDialogVisual({page,check});
  // Open the actual dashboard workflow, without fixture replacement or mocked API.
  await page.getByRole('button',{name:'Open menu',exact:true}).click();
