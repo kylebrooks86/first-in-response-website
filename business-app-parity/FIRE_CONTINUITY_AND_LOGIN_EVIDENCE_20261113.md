@@ -1,3 +1,9 @@
+## Nov30 CST — second dashboard coalescing correction build PASS and private main synchronized at c6fc40f5fe65f66bc159cb52d6f05141fddef382 (parent 32fca7216c1fd607a1c6c3ec6695252386277e3c), owner terminal local HEAD and remote main exact match, clean working tree, one file 125 insertions/15 deletions. 45/45 extracted handler assertions retained; previous 54/54 browser navigation evidence applies to prior build. Next targeted settled-home HTTP refresh probe only; no repeat navigation, dependency install or build. Actual cross-effect overlap and hidden-save/error behavior not yet established. Hosted QA/STAGING unchanged, NEW LIVE DARK, Job #0001 reserved. No deploy, migration, payment or paid service. 88/95 accepted, nine gates, seven open.
+
+[Issue #19 source receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7299523068).
+
+---
+
 ## Nov30 CST — owner Acer applied five guarded in-effect dashboard coalescing changes to private source based on 32fca7216c1fd607a1c6c3ec6695252386277e3c; only candidate/app/dashboard.tsx modified (125 insertions/15 deletions), pre-change backup retained. Extracted actual-handler deferred-promise regression 45/45 PASS: initial load, resume suppression, saves queued, one follow-up, later focus, hidden background, timer, cancellation and peak 1 per effect. Distinct component mounts and actual HTTP overlap still unverified; build of new change pending. Hidden save refresh now permitted intentionally; test did not explicitly verify hidden save or rejection. Prior navigation 54/54 and initial build/push retained within their own source scope. No deployment, migration, payment or paid services. 88/95, nine gates, seven open.
 
 [Issue #19 regression receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7299478664).
