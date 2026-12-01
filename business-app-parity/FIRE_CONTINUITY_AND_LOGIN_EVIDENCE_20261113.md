@@ -1,3 +1,9 @@
+## Nov30 CST — G10-03 final STAGING inactive version hosted readback PASS within configuration scope. Version `92198af8-fd98-4253-b31c-05696ea05a02`, existing `d0234a45-456b-4ab5-b595-38d0acf35ae6` at 100% per post-upload receipt #7297494887. Owner Wrangler versions view confirms physical D1 `afb2c05a-d794-4a9a-b580-924ce01c26ad`, existing three secret names FIRE_ADMIN_PASSWORD_HASH, FIRE_SESSION_SECRET, STRIPE_SECRET_KEY (values not inspected), all eight expected bindings including DB, disabled Stripe, owner-review-only backups, numbering and private activation. No R2. Local preview/logging disabled; effective non-versioned settings not independently checked in this readback. Asset count discrepancy retained, no independent hosted bytes or functional authentication proof. Single upload consumed; no retry. Separate exact activation approval required. 88/95, nine gates, seven open; NEW LIVE DARK, Job #0001 reserved.
+
+[Issue #19 hosted readback](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7297512692).
+
+---
+
 ## Nov30 19:11 CST — Final QA targeted functional smoke PASS
 
 Owner reports all four requested final QA functional checks passed on Acer. [Issue #19 receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7297232763). Exact active QA version f0454dbd-dc77-47e4-8f69-b1ec336ca1a1; private source 20e74975de8eaa6c965ca5ee47b97c860f58efe7. Owner-observed changed-function smoke accepted as subproof, not independent full security or cross-environment parity. No repeat. 88/95, nine gates, seven open rows G10-03/06/07/08/09/10/12. Next prepare final STAGING parity candidate, preserve existing independent D1/auth/rollback, disabled Stripe; exact separate authorization before upload or activation. NEW LIVE DARK and Job #0001 reserved.
