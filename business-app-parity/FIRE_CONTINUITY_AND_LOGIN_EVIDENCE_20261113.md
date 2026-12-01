@@ -1,3 +1,9 @@
+## Nov30 CST — final STAGING four targeted owner Acer functional checks PASS: login, dashboard/navigation, customers/estimates/invoices/scheduling, business settings/owner backup review. Active version 92198af8-fd98-4253-b31c-05696ea05a02 at 100% per #7297542639. Owner-observed smoke only; no repeat. QA and STAGING final candidate smoke complete. G10-03 remains open for protected DR/NEW LIVE parity; G10-09 final audit outstanding. Existing ingress, effective logging and hosted byte limitations retained. 88/95, nine gates, seven remaining; no new provider writes or authorization. NEW LIVE DARK, Job #0001 reserved.
+
+[Issue #19 smoke receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7297571390).
+
+---
+
 ## Nov30 19:27 CST — G10-03 final STAGING activation SUCCESS. Exact owner authorization #7297523087 executed via Acer Wrangler 4.151.0. Pre-transition version d0234a45-456b-4ab5-b595-38d0acf35ae6 at 100%; new 92198af8-fd98-4253-b31c-05696ea05a02 at 100% confirmed by post-transition deployments status (2026-12-01T01:27:55.720Z). Prior version retained as rollback reference, not freshly re-read. Prior candidate binding/secret-name proof #7297512692; source intended private main 20e74975de8eaa6c965ca5ee47b97c860f58efe7. Logpush false synced; observability skipped (not proof of effective setting), tail consumers skipped. Existing ingress settings not independently re-read; no trigger changes requested. No migrations, Stripe activation, R2, QA/DR/NEW LIVE changes. Asset count discrepancy and independent hosted byte attestation remain limitations. Next targeted STAGING authenticated functional smoke; no repeat upload, QA tests or activation. 88/95, nine formal gates, seven remaining; NEW LIVE DARK, Job #0001 reserved.
 
 [Issue #19 activation receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7297542639).
