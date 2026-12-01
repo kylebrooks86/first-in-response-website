@@ -1,3 +1,9 @@
+## Nov30 CST — G10-09 dashboard local source optimization applied on private checkout base 20e74975de8eaa6c965ca5ee47b97c860f58efe7. Owner diff confirms only candidate/app/dashboard.tsx modified (45 additions, 5 deletions), blob prefix 76b6228. Five Home feeds now suppress repeated focus/visibility resume events within 250ms; save events and timer remain unchanged. First broad match guard stopped safely (six matches); corrected five line-scoped changes succeeded; unrelated sixth handler untouched. Backup FIRE-DASHBOARD-PRE-REFRESH-FIX-20261130.tsx retained on Acer. Actual extracted handler tests 30/30 PASS, six each; not browser timing, full compile, comprehensive in-flight coalescing or hosted proof. Source uncommitted; next preserve local correction and inspect existing PIN/passkey activation gates. QA/STAGING serving versions unchanged, DR/NEW LIVE uploads deferred until actionable audit fixes addressed. No deployment, migration, payments, paid services or R2. Formal 88/95, nine gates; NEW LIVE DARK, Job #0001 reserved.
+
+[Issue #19 regression receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7299008713).
+
+---
+
 ## Nov30 CST — final STAGING four targeted owner Acer functional checks PASS: login, dashboard/navigation, customers/estimates/invoices/scheduling, business settings/owner backup review. Active version 92198af8-fd98-4253-b31c-05696ea05a02 at 100% per #7297542639. Owner-observed smoke only; no repeat. QA and STAGING final candidate smoke complete. G10-03 remains open for protected DR/NEW LIVE parity; G10-09 final audit outstanding. Existing ingress, effective logging and hosted byte limitations retained. 88/95, nine gates, seven remaining; no new provider writes or authorization. NEW LIVE DARK, Job #0001 reserved.
 
 [Issue #19 smoke receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7297571390).
