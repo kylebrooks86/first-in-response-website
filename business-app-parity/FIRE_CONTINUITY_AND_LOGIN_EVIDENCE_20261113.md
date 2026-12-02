@@ -1,3 +1,9 @@
+## Dec 2 CST — Owner authorized QA-only version preview URL disablement and supplied Cloudflare Domains screenshot for fire-fullapp-qa-20261016 showing production workers.dev toggle ON and wildcard Preview toggle OFF. Dashboard configuration evidence accepted within scope; post-change HTTP reachability not independently verified. Screenshot also shows normal production URL 'Anyone with this URL can visit. Enable Access', so do not infer Cloudflare Access protection on this origin; existing application-level auth remains required. No activation authorized yet. Candidate f22cac97-ede5-42a2-8f7e-6585fce3dfeb, prior serving f0454dbd-dc77-47e4-8f69-b1ec336ca1a1. Next separately authorized QA activation with Stripe and passkeys disabled; no migration, other environment changes or paid service. 88/95 accepted, 9/10 gates.
+
+[Issue #19 receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7360696664).
+
+---
+
 ## Dec 2 CST — Inactive QA version f22cac97-ede5-42a2-8f7e-6585fce3dfeb read-only verification: version view confirms exact QA D1 UUID 8ccfb1f8-1657-4074-b1b2-47de78f95003, existing secret names FIRE_QA_PASSWORD_HASH and FIRE_QA_SESSION_SECRET, synthetic-only/numbering/owner-review flags, disabled Stripe and device passkey/enrollment flags. Unauthenticated preview root HTTP 307 Location /login; /api/customers and /api/backup HTTP 401. Application-level denial proven only on these tested paths; preview remains reachable, not disabled or independently Access-protected. Do not repeat these checks. Resolve effective QA preview setting with separate owner authorization if changing hosted configuration; activation separately gated. Existing QA f0454dbd-dc77-47e4-8f69-b1ec336ca1a1 remains serving per prior deployment evidence. No hosted change, 88/95 accepted, 9/10 gates.
 
 [Issue #19 receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7360639942).
