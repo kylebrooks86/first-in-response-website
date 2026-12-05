@@ -1,3 +1,11 @@
+## Dec 4 CST — Private checkout return corrections initial local checks
+
+Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016 working tree, four intended uncommitted files: checkout route returns deposit to estimate and balance to same-customer invoice; estimate acceptance component receives lifecycle status; invoice return reconciles matching balance session via existing provider verification and refreshes ledger state. Initial tsc --noEmit PASS, existing checkout owner integrity source/SQLite 56 PASS (no provider calls), git diff --check PASS. Earlier partial component patch repaired and compilation passed. Not yet targeted new behavior acceptance, committed or deployed. Remaining lifecycle text and targeted return route/confirmation regression checks; preserve prior Stripe receipts. 88/95 and 9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432449009).
+
+---
+
 ## Dec 4 CST — Authorized Stripe TEST end-to-end transaction sequence verified
 
 Dec 4 CST owner Stripe dashboard screenshot confirms exact original deposit checkout.session.completed evt_1UjAVf7ND12rd1wIfru330lp Delivered HTTP 200 OK at Dec 5 2026 04:23:45 UTC to active isolated endpoint we_1UXYgG7ND12rd1wIB4CmcxGy /api/payments/webhook. Together with prior endpoint receipts #7432324558, independent Stripe sandbox reads, owner workflow and exact D1 payment/refund linkage receipts #7432279461 and #7432296989, the authorized $100 job/$50 deposit/$50 balance/$10 tip/$20 principal refund/$5 tip refund sequence passes within documented scope: $110 gross, $25 refunds, $85 net before fees, $20 principal remaining. No additional payments or event replay required or authorized. Successful delivery and reconciled state establish positive hosted integration evidence, not fresh negative-signature or replay test proof or final candidate parity. No real charges, deployment or other environment changes. Formal tracker stays 88/95 and 9/10 until exact criterion acceptance reconciled. Outstanding shared-source improvements: stale post-payment estimate redirect/scheduling message, promotion validation/recovery, matching dashboard New Customer button, private estimate notes access, plus already recorded final release requirements.
