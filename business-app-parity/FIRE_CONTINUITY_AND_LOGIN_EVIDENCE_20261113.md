@@ -1,3 +1,11 @@
+## Dec 4 CST — Promotion corrections private remote verified
+
+Owner Acer private main push fb8e2d7dfef0b303150e227f1818f952448a9b7c exact ls-remote equality confirmed, promotion correction three files 184 insertions/5 deletions; 173 passing scoped promotion assertions retained. Today header actual source still only NewEstimate; AddCustomer existing callback supports startEstimate. Next reuse existing dialog and preserve verified customer selection/estimate handoff; no new storage or endpoint. Mandatory final comprehensive audit retained #189. No deployment/payment/database changes; 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432960057).
+
+---
+
 ## Dec 4 CST — Promotion validation and recovery regression passed
 
 Owner Acer private HEAD 960b26e19c110f7331c0ef206f6de6cb947a2719: promotion service ID/name matching filter and explicit pre-write promotion rejection recovery applied to dashboard.tsx and estimates/route.ts; tsc/diff passed, 25 insertions/5 deletions before test. Owner confirms new test-promotion-recovery-local.mjs 25/25 and existing actual SQLite promotion attribution 148 PASS plus renamed/custom catalog history checks. 173 counted assertions/scenarios, cumulative recent scoped 361. Tests verify filter, invalid evidence no writes, manual retry, conflicting replay no recovery-release flag, marker success/failure behavior; not hosted reproduction, integrated browser acceptance or general concurrent-request proof. Changes still uncommitted; save three intended files. Next Today dashboard New Customer placement, then remaining approved flexibility verification and mandatory comprehensive final audit per #189/#7432917602. Formal 88/95,9/10 unchanged. No hosted writes/payments/deployment.
