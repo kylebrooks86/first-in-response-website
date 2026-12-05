@@ -1,3 +1,11 @@
+## Dec 4 CST — Authenticated Stripe TEST connection ready
+
+Dec 4 21:25 CST owner authenticated browser screenshot at fire-stripe-test-20261101.kyle-bfc.workers.dev/api/payments/connection confirms actual Worker-to-Stripe read-only diagnostic: diagnosticOnly=true, endToEndVerified=false, connectionReady=true, mode=sandbox, webhookSecretConfigured=true, accountVerified=true, webhookConfigurationVerified=true, reason=read_only_configuration_matches. Explicit warning: signing-secret correctness, delivery, checkout, refund and ledger reconciliation still require authorized sandbox tests. Retain prior active version a9ea9c1d-a856-4831-b3a0-c06da8c51ff1 and isolated D1 dba421ba-fc66-4cf8-9c31-51616f8249ba evidence; screenshot does not independently pin serving version. Do not repeat connection check, reinstall credentials or modify webhook configuration. Before any synthetic write, reconcile isolated schema/backup evidence and obtain exact authorization for existing $100 job plan ($50 deposit, $50 balance, $10 tip, $20 principal refund, $5 tip refund). No real payments, deployment or database changes. 88/95 accepted, 9/10 gates; NEW LIVE DARK Job #0001 reserved.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431059090).
+
+---
+
 ## Dec 4 CST — Verified visual source pushed to private GitHub
 
 Dec 4 CST owner terminal confirms private GitHub push succeeded: kylebrooks86/fire-business-app-private main 7240011..8872dd5, exact previously recorded local commit 8872dd5f2670b0512537ff46dae74e70fb5f0016. CSS-only source saved remotely; no deployment evidence or authorization inferred. 468 compiled visual-only assertions passed before Windows cleanup exit 1, plus 80 targeted assertions; full HTTP denial-response failure remains open. Preserve original suites and no repeat of unchanged visual checks. Next bounded release task: authenticated read-only Stripe TEST /api/payments/connection against already active isolated TEST Worker, before synthetic payment authorization; separately prepare corrected QA candidate manifest and exact upload authorization. 88/95, 9/10 unchanged; NEW LIVE DARK Job #0001 reserved.
