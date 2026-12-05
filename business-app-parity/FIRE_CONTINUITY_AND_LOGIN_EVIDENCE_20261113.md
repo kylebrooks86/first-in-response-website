@@ -1,3 +1,11 @@
+## Dec 4 CST — Private estimate notes implementation compiled
+
+Owner Acer private HEAD e9a19da36d2a18f31916461735ba03e73d6b85e8: optional internalNote state/UI and estimate POST atomic customer_notes insert keyed by estimate ID applied to dashboard.tsx and estimates/route.ts; tsc --noEmit and git diff --check PASS, 30 insertions/7 deletions. Request fingerprint includes submitted note, replay and first receipt read back matching note/customer. Not yet tested or committed. Existing customer history reused, no schema changes. Need verify reserved customer flag marker cannot be interpreted as a manual flag, local SQLite route behavior and public isolation. Promotion mismatch hypothesis remains unverified. No remote DB or deployment. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432769524).
+
+---
+
 ## Dec 4 CST — Primary creation button private remote verified
 
 Owner Acer private commit e9a19da36d2a18f31916461735ba03e73d6b85e8 pushed and exact remote main verified; three intended files, 128 insertions/2 deletions, prior 14/14 local browser fixture and TypeScript PASS retained. No deployment. Owner source search confirms existing customer notes UI and app/api/customer-notes/route.ts; next inspect actual private estimate creation transaction and notes API before implementing optional owner-only notes, preserving retry/idempotency and public isolation. Formal 88/95,9/10 unchanged.
