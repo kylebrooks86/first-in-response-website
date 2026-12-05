@@ -1,3 +1,11 @@
+## Dec 4 CST — Primary creation button alignment applied locally
+
+Owner Acer private HEAD cb7b7234ee82db833859728515c02b0670e0a2b3: targeted dashboard.tsx and globals.css creation button alignment applied, 34 insertions/2 deletions across two files, TypeScript passed. Shared fire-create-action class for normal New estimate/New customer triggers, 156x48px (144px width <=360px), existing pending customer recovery and revise quote excluded. Local visual verification and commit pending; no hosted or data changes. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432642480).
+
+---
+
 ## Dec 4 CST — Payment-return corrections private remote verified
 
 Owner Acer git push origin main succeeded 8872dd5..cb7b723; git ls-remote independently reports exact private remote main cb7b7234ee82db833859728515c02b0670e0a2b3. Payment-return correction batch now locally built, committed and remotely saved; prior 144 scoped regression cases retained. No hosted deployment/acceptance. Next dashboard New Customer trigger alignment, private estimate notes, promotion validation/recovery. Initial dashboard search matched inline estimate customer text, not the actual dashboard action; inspect component call sites and trigger styling rather than changing inline customer behavior. Formal 88/95,9/10 unchanged.
