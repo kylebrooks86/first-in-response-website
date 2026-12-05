@@ -1,3 +1,11 @@
+## Dec 4 CST — Lifecycle wording and flexible deposit regression
+
+Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: estimate lifecycle messages corrected, tsc --noEmit passed; public payment visibility test initially failed obsolete exact Reservation deposit label assertion. Updated only that assertion to verify existing conditional zero/required deposit labels plus actual amount. Owner diff confirms narrow test change; 60/60 source assertions PASS, prior 56 checkout owner isolation checks retained. Four application files and one test file remain uncommitted; targeted new return-path behavior not yet established. No deployment or payment changes. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432514853).
+
+---
+
 ## Dec 4 CST — Private checkout return corrections initial local checks
 
 Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016 working tree, four intended uncommitted files: checkout route returns deposit to estimate and balance to same-customer invoice; estimate acceptance component receives lifecycle status; invoice return reconciles matching balance session via existing provider verification and refreshes ledger state. Initial tsc --noEmit PASS, existing checkout owner integrity source/SQLite 56 PASS (no provider calls), git diff --check PASS. Earlier partial component patch repaired and compilation passed. Not yet targeted new behavior acceptance, committed or deployed. Remaining lifecycle text and targeted return route/confirmation regression checks; preserve prior Stripe receipts. 88/95 and 9/10 unchanged.
