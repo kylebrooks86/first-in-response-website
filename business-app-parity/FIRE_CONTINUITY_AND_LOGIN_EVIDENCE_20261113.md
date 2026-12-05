@@ -1,3 +1,11 @@
+## Dec 4 CST — Independent Stripe TEST SQL export downloaded
+
+Dec 4 CST owner Wrangler 4.92.0 remote export completed successfully against exact isolated Stripe TEST D1 fire-stripe-test-db-20261101 (dba421ba-fc66-4cf8-9c31-51616f8249ba). Local file FIRE-STRIPE-TEST-BACKUP-20261204-213900.sql, 34112 bytes; export snapshot identifier matches prior Time Travel bookmark. No restore or application-data writes performed. Temporary provider-signed download URL omitted from records; provider-managed export storage is not an owner R2 subscription activation. SHA256 output absent from pasted terminal; obtain separately without another export. Private storage/custody confirmation pending; exact sandbox payment authorization still required. No new gate acceptance; 88/95, 9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431250285).
+
+---
+
 ## Dec 4 CST — Stripe TEST recovery bookmark captured
 
 Dec 4 CST owner exact Stripe TEST D1 console /bookmark returned current Time Travel recovery bookmark successfully; full identifier retained privately by owner, not reproduced in tracker. Baseline counts and schema receipt #7431201545 retained. No /restore executed or authorized. Recovery point exists within provider retention, not independent backup or restored-data proof. Independent private TEST backup custody still unverified; exact sandbox transaction authorization still required. No Stripe writes, deployment, migration, restore or gate acceptance. 88/95, 9/10 unchanged.
