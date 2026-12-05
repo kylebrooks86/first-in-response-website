@@ -1,3 +1,11 @@
+## Dec 4 CST — Checkout return correction build and private local commit
+
+Owner Acer production npm run build PASS and local private commit cb7b7234ee82db833859728515c02b0670e0a2b3 (parent 8872dd5f2670b0512537ff46dae74e70fb5f0016), message Correct checkout return destinations and customer payment lifecycle. Exactly eight files committed, 342 insertions, 11 deletions: four application files, three new scoped test scripts and one updated visibility test. All 144 scoped assertions/scenarios retained, tsc and diff validation PASS. Seven unrelated diagnostic scripts and tsconfig.tsbuildinfo remain untracked, not committed. Private remote push not yet verified. No hosted deployment or payment changes. Next dashboard New Customer alignment, private estimate notes and promotion validation/recovery. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432573689).
+
+---
+
 ## Dec 4 CST — Customer lifecycle regression scenarios passed
 
 Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: actual extracted estimate lifecycle JSX test 11/11 PASS, covering unsigned, zero deposit, outstanding/received deposit, scheduled without deposit, completed unpaid/paid, payment review, superseded/declined, complimentary completed. Prior 56+60+6+11 retained; 144 passing assertions/scenarios across five scoped suites, TypeScript and diff checks passed. Four application files and four regression scripts (one updated, three new) remain local/uncommitted; final build and exact commit pending. No hosted verification or deployment claimed, no payment mutations. Formal 88/95,9/10 unchanged.
