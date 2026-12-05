@@ -1,3 +1,11 @@
+## Dec 4 CST — Authorized Stripe TEST refunds succeeded
+
+Dec 4 CST owner authorized synthetic refund sequence now completed in UI and independently verified in Stripe sandbox: same balance PI pi_3UjAh87ND12rd1wI1MJHcpcD has exactly two succeeded USD refunds, re_3UjAh87ND12rd1wI18xTuTy6 2000 cents principal (fire_refund_id 661a32f9-cac3-4587-9156-1edf9f26dc55), re_3UjAh87ND12rd1wI1yJRk7XO 500 cents tip (fire_refund_id c0d4ea90-6a12-46d2-a435-9b3175c7c3f0). Refund metadata distinguishes principal payment ID vs :tip suffix. Four matching refund.created/charge.refunded events livemode=false pending_webhooks=0; final charge amount_refunded=2500. UI shows separate -$20 and -$5 refunds, completed job $20 remaining (tip refund does not reopen principal). Gross 11000, refunded 2500, net 8500 before fees, principal 8000, tip 500. Do not repeat authorized transactions; next D1 exact scoped readback and endpoint-specific delivery receipts. No real money or other environment changes. 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432254281).
+
+---
+
 ## Dec 4 CST — Sandbox balance and tip paid; customer return-page defect
 
 Dec 4 CST authorized synthetic final checkout: Stripe sandbox read confirms exact matching estimate dbd0a215-9273-40df-b873-15f077e4d926 balance session complete/paid/livemode=false USD 6000 cents, principal 5000 tip 1000, PI pi_3UjAh87ND12rd1wI1MJHcpcD, checkout completion evt_1UjAhA7ND12rd1wINGKT2K2p pending_webhooks=0. Two matching paid checkout sessions total $110 gross ($100 principal+$10 tip). Owner screenshot confirms payment received and review prompt, but final invoice checkout redirects to estimate page displaying stale 'will contact you to schedule' plus historical deposit terms despite job completion. Owner explicitly requests correction; track pre-release shared-source defect: use correct invoice return destination and lifecycle-aware messages, preserve safe token scoping, payment verification, review eligibility and refund-aware balances. Root cause not yet source verified; no deployed fix. Do not repeat payment. Next owner Payments view for exact synthetic job, verify ledger before authorized $20 principal/$5 tip refund (no existing records). Endpoint-specific signed delivery and database reconciliation pending. 88/95,9/10 unchanged.
