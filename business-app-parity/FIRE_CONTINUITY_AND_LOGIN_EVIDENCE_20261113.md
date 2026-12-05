@@ -1,3 +1,11 @@
+## Dec 4 CST — Payment-return corrections private remote verified
+
+Owner Acer git push origin main succeeded 8872dd5..cb7b723; git ls-remote independently reports exact private remote main cb7b7234ee82db833859728515c02b0670e0a2b3. Payment-return correction batch now locally built, committed and remotely saved; prior 144 scoped regression cases retained. No hosted deployment/acceptance. Next dashboard New Customer trigger alignment, private estimate notes, promotion validation/recovery. Initial dashboard search matched inline estimate customer text, not the actual dashboard action; inspect component call sites and trigger styling rather than changing inline customer behavior. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432585150).
+
+---
+
 ## Dec 4 CST — Checkout return correction build and private local commit
 
 Owner Acer production npm run build PASS and local private commit cb7b7234ee82db833859728515c02b0670e0a2b3 (parent 8872dd5f2670b0512537ff46dae74e70fb5f0016), message Correct checkout return destinations and customer payment lifecycle. Exactly eight files committed, 342 insertions, 11 deletions: four application files, three new scoped test scripts and one updated visibility test. All 144 scoped assertions/scenarios retained, tsc and diff validation PASS. Seven unrelated diagnostic scripts and tsconfig.tsbuildinfo remain untracked, not committed. Private remote push not yet verified. No hosted deployment or payment changes. Next dashboard New Customer alignment, private estimate notes and promotion validation/recovery. Formal 88/95,9/10 unchanged.
