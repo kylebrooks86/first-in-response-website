@@ -1,3 +1,11 @@
+## Dec 4 CST — Private estimate notes SQLite regression passed
+
+Owner Acer private HEAD e9a19da36d2a18f31916461735ba03e73d6b85e8: actual estimate POST via disposable SQLite scripts/test-estimate-private-notes-local.mjs PASS 30/30. New/existing customers, no-note compatibility, exact amounts and association, no raw note in estimate receipt/service items, replay without duplicates, changed-note conflict, invalid/oversized/reserved flag refusal, atomic rollback, anonymous denial, direct source isolation in public estimate/invoice/pay pages. Added reserved [FIRE FLAG] prefix rejection. TypeScript and diff validation PASS. Two application files and new test uncommitted. Public isolation checks are scoped source assertions, not full hosted acceptance. No remote data/payment/deployment changes. Next commit and remote save, then promotion service identity mismatch and flexible deposit compatibility investigation. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432795112).
+
+---
+
 ## Dec 4 CST — Private estimate notes implementation compiled
 
 Owner Acer private HEAD e9a19da36d2a18f31916461735ba03e73d6b85e8: optional internalNote state/UI and estimate POST atomic customer_notes insert keyed by estimate ID applied to dashboard.tsx and estimates/route.ts; tsc --noEmit and git diff --check PASS, 30 insertions/7 deletions. Request fingerprint includes submitted note, replay and first receipt read back matching note/customer. Not yet tested or committed. Existing customer history reused, no schema changes. Need verify reserved customer flag marker cannot be interpreted as a manual flag, local SQLite route behavior and public isolation. Promotion mismatch hypothesis remains unverified. No remote DB or deployment. Formal 88/95,9/10 unchanged.
