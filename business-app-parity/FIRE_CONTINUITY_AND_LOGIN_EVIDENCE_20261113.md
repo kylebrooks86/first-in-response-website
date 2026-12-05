@@ -1,3 +1,11 @@
+## Dec 4 CST — Owner authorizes isolated Stripe TEST transactions
+
+Dec 4 CST owner explicitly confirms private custody of isolated TEST SQL backup and authorizes one new synthetic $100 job, $50 deposit, $50 balance, $10 tip, $20 principal refund, $5 tip refund, signed webhook and exact-cent ledger verification. Stripe sandbox/test cards only, preserve existing records; no real money/customer communications, production Stripe changes, deployment/migration/restore, paid services/R2 or QA/STAGING/DR/NEW LIVE changes. Scope pinned to fire-stripe-test-20261101, last verified active a9ea9c1d-a856-4831-b3a0-c06da8c51ff1, D1 dba421ba-fc66-4cf8-9c31-51616f8249ba, sandbox acct_1ULRIG7ND12rd1wI. Baseline and backup receipts retained. Authorization recorded, no transaction yet executed; stop at first mismatch and do not duplicate charge/refund. Expected principal net $80, tip net $5, total $85 before processor fees. 88/95, 9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431280129).
+
+---
+
 ## Dec 4 CST — Stripe TEST SQL backup fingerprint captured
 
 Dec 4 CST owner PowerShell Get-FileHash confirms SHA256 6F32D8333E492E9BFDF8341F5C3928A0C7B501102CA54508758311CFAE1D9AF5 for FIRE-STRIPE-TEST-BACKUP-20261204-213900.sql (34112 bytes, exact TEST D1 export per #7431250285). Recovery bookmark and SQL export evidence retained; fingerprint captured, independent restore not performed. Owner local file existence verified; private/encrypted custody confirmation remains pending. No signed download URL or SQL content retained. Next exact owner authorization for isolated synthetic $100 job, $50 deposit, $50 balance, $10 tip, $20 principal refund, $5 tip refund, signed webhook and exact-cent ledger checks; no existing record changes, live Stripe, real money, other environment mutations or communications. 88/95, 9/10 unchanged.
