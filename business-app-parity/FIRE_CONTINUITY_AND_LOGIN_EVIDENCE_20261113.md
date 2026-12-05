@@ -1,3 +1,11 @@
+## Dec 4 CST — Stripe TEST estimate recovery and dashboard customer shortcut request
+
+Dec 4 CST owner Stripe TEST estimate workflow encountered 'Service names changed since the promotion check. Refresh selected services or apply discounts manually.' displayed on customer-details step, followed by pending quote recovery request. Exact request lookup returned no matching saved estimate; owner independently confirmed no new estimate exists in stored quotes, then used app's owner-review recovery release. Latest screenshot shows clean create-estimate step 1 and two existing estimate badges/list rows. No payment initiated or successful new estimate established. Root cause not yet verified; investigate promotion snapshot/name validation and whether definitive rejected saves retain pending request unnecessarily, preserving uncertain-save duplicate protection. Owner additionally requests dashboard '+ New customer' immediately beside '+ New estimate', equally accessible, reusing existing customer creation workflow; responsive alignment and light/dark, no added complexity. Track shared source fix/addition before final release; no deployment authorized. Resume authorized isolated synthetic estimate from clean form; check existing customer search before creating another record. 88/95, 9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431627281).
+
+---
+
 ## Dec 4 CST — Owner authorizes isolated Stripe TEST transactions
 
 Dec 4 CST owner explicitly confirms private custody of isolated TEST SQL backup and authorizes one new synthetic $100 job, $50 deposit, $50 balance, $10 tip, $20 principal refund, $5 tip refund, signed webhook and exact-cent ledger verification. Stripe sandbox/test cards only, preserve existing records; no real money/customer communications, production Stripe changes, deployment/migration/restore, paid services/R2 or QA/STAGING/DR/NEW LIVE changes. Scope pinned to fire-stripe-test-20261101, last verified active a9ea9c1d-a856-4831-b3a0-c06da8c51ff1, D1 dba421ba-fc66-4cf8-9c31-51616f8249ba, sandbox acct_1ULRIG7ND12rd1wI. Baseline and backup receipts retained. Authorization recorded, no transaction yet executed; stop at first mismatch and do not duplicate charge/refund. Expected principal net $80, tip net $5, total $85 before processor fees. 88/95, 9/10 unchanged.
