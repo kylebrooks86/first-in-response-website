@@ -1,3 +1,11 @@
+## Dec 4 CST — Exact Stripe TEST payment ledger reconciled
+
+Dec 4 CST owner scoped TEST D1 payments SELECT for estimate dbd0a215-9273-40df-b873-15f077e4d926 returned exactly five paid rows: deposit 5000, Tip 1000, balance 5000, Refund -2000, Tip Refund -500 cents. All match independently verified Stripe receipts; net principal 8000, tip 500, total 8500 before fees. gross_received_cents, bundled_tip_cents, processing_fee_cents, processing_method are null on all five rows; no fee accounting claim. Separate payment_refunds ledger provider-ID/status linkage and endpoint-specific signed delivery receipts remain pending. No new transactions needed; authorization consumed. 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432279461).
+
+---
+
 ## Dec 4 CST — Authorized Stripe TEST refunds succeeded
 
 Dec 4 CST owner authorized synthetic refund sequence now completed in UI and independently verified in Stripe sandbox: same balance PI pi_3UjAh87ND12rd1wI1MJHcpcD has exactly two succeeded USD refunds, re_3UjAh87ND12rd1wI18xTuTy6 2000 cents principal (fire_refund_id 661a32f9-cac3-4587-9156-1edf9f26dc55), re_3UjAh87ND12rd1wI1yJRk7XO 500 cents tip (fire_refund_id c0d4ea90-6a12-46d2-a435-9b3175c7c3f0). Refund metadata distinguishes principal payment ID vs :tip suffix. Four matching refund.created/charge.refunded events livemode=false pending_webhooks=0; final charge amount_refunded=2500. UI shows separate -$20 and -$5 refunds, completed job $20 remaining (tip refund does not reopen principal). Gross 11000, refunded 2500, net 8500 before fees, principal 8000, tip 500. Do not repeat authorized transactions; next D1 exact scoped readback and endpoint-specific delivery receipts. No real money or other environment changes. 88/95,9/10 unchanged.
