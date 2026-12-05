@@ -1,3 +1,11 @@
+## Dec 4 CST — Compiled visual-only assertions pass; Windows cleanup outstanding
+
+Dec 4 CST owner reports `PASS 468 compiled application visual-only checks. Local synthetic evidence only; no hosted or iOS acceptance claimed.` Separate runner derived from unchanged full suite retains actual synthetic login, local D1/customer/estimate setup and all three visual modules. Final exit 1 ONLY after pass summary: Windows EBUSY removing temporary Miniflare D1 directory fire-local-qa-http-F9UxZm. Preserve assertion evidence; no rerun solely for cleanup. 80 prior targeted geometry assertions also passed; latest build passed. Private base 7240011abb0a3f3d098fe6e70c8cc809ce2a4c07 plus uncommitted CSS corrections; exact final CSS hash/commit pending. Full HTTP suite remains unresolved: anonymous JSON POST returns 401/no session but response body terminates; bare Miniflare passes all four methods, framework cause unproven. Visual-only runner excludes unrelated security assertions, not a full suite pass. No deployed parity, full visual acceptance or gate closure claimed. 88/95, 9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7430787207).
+
+---
+
 ## Dec 4 CST — Stripe TEST runtime and provider configuration verified
 
 Owner Wrangler confirms active a9ea9c1d-a856-4831-b3a0-c06da8c51ff1 at 100%, independent TEST D1 dba421ba-fc66-4cf8-9c31-51616f8249ba, FIRE_STRIPE_MODE=test, expected account acct_1ULRIG7ND12rd1wI, Access required and private activation owner-approved, five encrypted secret names present. SITE_ORIGIN display truncated. Stripe connector confirms exact sandbox livemode=false and complete webhook list: dedicated six-event TEST endpoint enabled, legacy Sites endpoint disabled. Owner reports TEST app loads correctly. No repeat credential installation or activation. Worker credential validity, exact source parity, current ingress, signed delivery and ledger reconciliation not established. Next authenticated read-only /api/payments/connection and reconcile existing isolated schema/backup evidence before exact synthetic payment authorization. 88/95, 9/10 scoped gates; NEW LIVE DARK Job #0001 reserved. [Issue #19 receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7429836037).
