@@ -1,3 +1,11 @@
+## Dec 4 CST — Customer lifecycle regression scenarios passed
+
+Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: actual extracted estimate lifecycle JSX test 11/11 PASS, covering unsigned, zero deposit, outstanding/received deposit, scheduled without deposit, completed unpaid/paid, payment review, superseded/declined, complimentary completed. Prior 56+60+6+11 retained; 144 passing assertions/scenarios across five scoped suites, TypeScript and diff checks passed. Four application files and four regression scripts (one updated, three new) remain local/uncommitted; final build and exact commit pending. No hosted verification or deployment claimed, no payment mutations. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432550034).
+
+---
+
 ## Dec 4 CST — Invoice return confirmation scenarios passed
 
 Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: new scripts/test-invoice-return-local.mjs extracted actual invoice return block; 11/11 mocked provider/DB scenarios pass (matching balance, wrong estimate, deposit, missing/malformed session, owner preview, scheduled, unsigned, refund hold, overage hold, provider unavailable). Matching balance scenario refreshes paid cents and clears open checkout count. Prior 56+60+6 tests retained, total 133 cases/assertions across suites. No hosted calls or new financial mutations. Four application files, updated visibility test and two new regression scripts remain local/uncommitted. Lifecycle render checks and final build/commit pending; no hosted parity claim. Formal 88/95,9/10 unchanged.
