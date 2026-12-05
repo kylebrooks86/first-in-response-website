@@ -1,3 +1,11 @@
+## Dec 4 CST — Stripe TEST scheduled job and invoice generated
+
+Dec 4 CST authorized Stripe TEST synthetic job: owner screenshots confirm approved/signed estimate with photo permission No, $50 deposit paid and $50 balance, scheduled Dec 5 10 AM Central. Owner reports completed job report; invoice subsequently generated and owner-preview screenshots confirm exact $100 invoice total, $50 payments received, $50 balance due, due on receipt, default no tip $0, optional 5/10/15% tips $5/$10/$15 based on full invoice total. Next actual customer invoice link (not owner preview), select $10 tip and verify exact $60 sandbox checkout, submit once only. No balance settlement or refund yet verified; endpoint-specific delivery and D1 ledger reconciliation pending. No share tokens retained. Existing authorization and backup receipts preserved. 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431921146).
+
+---
+
 ## Dec 4 CST — First authorized sandbox deposit settled
 
 Dec 4 CST owner actual synthetic customer screenshots show signed $100 estimate and $50 deposit payment received/recorded, payment button absent after checkout. Independent Stripe sandbox read acct_1ULRIG7ND12rd1wI confirms matching Checkout session cs_test_a0lcLCzS3l7NmUTW7tp1PlA2OK0ZBenvhmdUklXJ0pOoiBoMcyTXsHD0Bi complete/paid/livemode=false/USD 5000 cents, estimate dbd0a215-9273-40df-b873-15f077e4d926, payment_type deposit, expected_amount_cents=5000, expected_charge_cents=5000, tip=0, PI pi_3UjAVe7ND12rd1wI1NvMGWMP. Matching checkout.session.completed evt_1UjAVf7ND12rd1wIfru330lp livemode=false pending_webhooks=0. This is provider settlement and event-level delivery status, not endpoint-specific signed delivery receipt or exact D1 ledger proof. Do not repeat deposit. Next owner estimate deposit status and scoped ledger reconciliation, then schedule/complete and $50 balance+$10 tip. No other environment changes; 88/95,9/10 unchanged. Prior estimate recovery defect and matching dashboard New Customer/optional private notes requests remain pending.
