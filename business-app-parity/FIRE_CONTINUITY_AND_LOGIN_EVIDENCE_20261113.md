@@ -1,3 +1,11 @@
+## Dec 4 CST — Invoice return confirmation scenarios passed
+
+Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: new scripts/test-invoice-return-local.mjs extracted actual invoice return block; 11/11 mocked provider/DB scenarios pass (matching balance, wrong estimate, deposit, missing/malformed session, owner preview, scheduled, unsigned, refund hold, overage hold, provider unavailable). Matching balance scenario refreshes paid cents and clears open checkout count. Prior 56+60+6 tests retained, total 133 cases/assertions across suites. No hosted calls or new financial mutations. Four application files, updated visibility test and two new regression scripts remain local/uncommitted. Lifecycle render checks and final build/commit pending; no hosted parity claim. Formal 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432538048).
+
+---
+
 ## Dec 4 CST — Checkout return destination scenarios passed
 
 Owner Acer private HEAD 8872dd5f2670b0512537ff46dae74e70fb5f0016: newly created scripts/test-checkout-return-local.mjs executes extracted actual return-path block with mocked DB and reservation release. Six scenarios PASS: deposit estimate return, balance invoice return, null/empty/malformed/external invoice token rejection. Prior 56 ownership and 60 visibility assertions retained; 122 cases/assertions across suites. No provider calls or remote DB. Invoice confirmation block and lifecycle rendering still need targeted behavioral checks; source changes uncommitted and undeployed. Formal 88/95,9/10 unchanged.
