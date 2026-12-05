@@ -1,3 +1,11 @@
+## Dec 4 CST — Sandbox balance and tip paid; customer return-page defect
+
+Dec 4 CST authorized synthetic final checkout: Stripe sandbox read confirms exact matching estimate dbd0a215-9273-40df-b873-15f077e4d926 balance session complete/paid/livemode=false USD 6000 cents, principal 5000 tip 1000, PI pi_3UjAh87ND12rd1wI1MJHcpcD, checkout completion evt_1UjAhA7ND12rd1wINGKT2K2p pending_webhooks=0. Two matching paid checkout sessions total $110 gross ($100 principal+$10 tip). Owner screenshot confirms payment received and review prompt, but final invoice checkout redirects to estimate page displaying stale 'will contact you to schedule' plus historical deposit terms despite job completion. Owner explicitly requests correction; track pre-release shared-source defect: use correct invoice return destination and lifecycle-aware messages, preserve safe token scoping, payment verification, review eligibility and refund-aware balances. Root cause not yet source verified; no deployed fix. Do not repeat payment. Next owner Payments view for exact synthetic job, verify ledger before authorized $20 principal/$5 tip refund (no existing records). Endpoint-specific signed delivery and database reconciliation pending. 88/95,9/10 unchanged.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7431975697).
+
+---
+
 ## Dec 4 CST — Stripe TEST scheduled job and invoice generated
 
 Dec 4 CST authorized Stripe TEST synthetic job: owner screenshots confirm approved/signed estimate with photo permission No, $50 deposit paid and $50 balance, scheduled Dec 5 10 AM Central. Owner reports completed job report; invoice subsequently generated and owner-preview screenshots confirm exact $100 invoice total, $50 payments received, $50 balance due, due on receipt, default no tip $0, optional 5/10/15% tips $5/$10/$15 based on full invoice total. Next actual customer invoice link (not owner preview), select $10 tip and verify exact $60 sandbox checkout, submit once only. No balance settlement or refund yet verified; endpoint-specific delivery and D1 ledger reconciliation pending. No share tokens retained. Existing authorization and backup receipts preserved. 88/95,9/10 unchanged.
