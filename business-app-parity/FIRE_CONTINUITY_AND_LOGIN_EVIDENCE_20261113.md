@@ -1,3 +1,11 @@
+## Dec 4 CST — Stripe TEST endpoint delivery receipts
+
+Dec 4 CST (Dec 5 05:01 UTC dashboard refresh) owner screenshot exact Stripe sandbox account and active endpoint we_1UXYgG7ND12rd1wIB4CmcxGy targeting fire-stripe-test-20261101.kyle-bfc.workers.dev/api/payments/webhook shows HTTP 200 OK on refund.created at 04:54:26 UTC (selected detail Delivered, exact tip event evt_3UjAh87ND12rd1wI1vnfc37n), refund.created at 04:53:01 UTC (matches principal refund timing), checkout.session.completed at 04:35:38 UTC (matches balance checkout timing). Prior provider read confirms both checkout events and matching refund events pending_webhooks=0; exact-cent payment/refund linkage reconciled. Deposit endpoint delivery row not visible in screenshot; obtain only that existing row by exact event search evt_1UjAVf7ND12rd1wIfru330lp, no resend. No additional financial mutations, configuration changes or formal gate acceptance; 88/95 and 9/10 unchanged. Customer return-page defect, estimate recovery defect, matching dashboard New Customer and private notes access pending.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7432324558).
+
+---
+
 ## Dec 4 CST — Stripe TEST refund ledger linkage verified
 
 Dec 4 CST owner scoped TEST D1 payment_refunds LEFT JOIN payments confirms exactly two linked Stripe-mode succeeded refunds for synthetic estimate dbd0a215-9273-40df-b873-15f077e4d926: 2000 cents against original balance 5000, provider re_3UjAh87ND12rd1wI18xTuTy6, completed 2026-12-05T04:53:00.576Z; 500 cents against original Tip 1000, provider re_3UjAh87ND12rd1wI1yJRk7XO, completed 2026-12-05T04:54:26.065Z. Both provider IDs, amounts and statuses exactly match independent Stripe reads. Payment ledger and refund linkage reconciliation PASS within tested scope: gross 11000, refunded 2500, net principal 8000 and tip 500, net 8500 before fees. Preserve existing evidence and do not repeat financial mutations. Remaining payment-test evidence: endpoint-specific signed webhook delivery receipts for exact events; event-level pending_webhooks=0 already established. No new gate acceptance; 88/95 and 9/10 unchanged.
