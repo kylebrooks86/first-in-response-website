@@ -1,3 +1,11 @@
+## Dec 4 CST — Local visual correction source committed
+
+Dec 4 CST owner local private source commit 8872dd5f2670b0512537ff46dae74e70fb5f0016 (Correct FIRE dashboard and nested panel visual alignment), exactly one tracked file candidate/app/globals.css, 364 insertions/1 deletion. git diff --check only LF/CRLF warning; postcommit status contains only eight untracked diagnostic/build files, no tracked changes. Preserve 468 passing compiled visual-only assertions before Windows EBUSY cleanup and 80 earlier targeted geometry assertions. Local commit only; remote push, hosted deployment and parity not established. Full HTTP denial-response failure remains separate unresolved evidence. No gate closure; 88/95, 9/10 unchanged. Do not rerun successful unchanged visual checks.
+
+[Tracker receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7430802703).
+
+---
+
 ## Dec 4 CST — Compiled visual-only assertions pass; Windows cleanup outstanding
 
 Dec 4 CST owner reports `PASS 468 compiled application visual-only checks. Local synthetic evidence only; no hosted or iOS acceptance claimed.` Separate runner derived from unchanged full suite retains actual synthetic login, local D1/customer/estimate setup and all three visual modules. Final exit 1 ONLY after pass summary: Windows EBUSY removing temporary Miniflare D1 directory fire-local-qa-http-F9UxZm. Preserve assertion evidence; no rerun solely for cleanup. 80 prior targeted geometry assertions also passed; latest build passed. Private base 7240011abb0a3f3d098fe6e70c8cc809ce2a4c07 plus uncommitted CSS corrections; exact final CSS hash/commit pending. Full HTTP suite remains unresolved: anonymous JSON POST returns 401/no session but response body terminates; bare Miniflare passes all four methods, framework cause unproven. Visual-only runner excludes unrelated security assertions, not a full suite pass. No deployed parity, full visual acceptance or gate closure claimed. 88/95, 9/10 unchanged.
