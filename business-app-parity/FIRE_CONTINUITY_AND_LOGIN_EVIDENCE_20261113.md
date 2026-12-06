@@ -1,3 +1,9 @@
+## Dec 6 CST — Targeted hosted New Customer dialog check accepted
+
+Owner confirms New Customer beside New Estimate on Today dashboard opens correctly with accessible dialog buttons on QA source 9802e55, serving version 45eaaab3-4601-4380-94f8-7fa2362af209. No save or estimate handoff execution claimed. [Owner receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461894317). No repeat of this visual check; formal 88/95, 9/10 unchanged.
+
+---
+
 ## Dec 6 CST — Updated QA activation and initial hosted load verified
 
 Source label 9802e55, QA Worker fire-fullapp-qa-20261016 version 45eaaab3-4601-4380-94f8-7fa2362af209 independently read back at 100%, deployment created 17:38:45.450 UTC. Pinned Wrangler 4.92.0 resolved legacy_env error without sealed config edits. Owner confirms updated QA app loads correctly. Scope: initial hosted page load only, not independent authentication or comprehensive functional acceptance. Preserve prior rollback reference 9afa9c10-0982-440e-be6b-4ec72902b57c. No repeated upload/activation/readback. No migration in supplied commands, no Stripe or other environment changes authorized. Seven original Gate 10 rows remain, 88/95 and 9/10 unchanged. NEW LIVE DARK, Job #0001 reserved.
