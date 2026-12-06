@@ -1,3 +1,9 @@
+## Dec 6 CST — Owner directs elimination of redundant manual testing
+
+Reuse all accepted prior evidence and today's verified QA activation/load/New Customer/New Estimate visual checks. Stop individual repetitive owner checks; reconcile existing evidence and use targeted automated regression only for material changes or truly uncovered release-critical requirements. No implied waiver of final audit or unverified functionality, no new deployment/payment consent. 88/95, 9/10 unchanged. [Owner direction](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461933051).
+
+---
+
 ## Dec 6 CST — Targeted hosted New Estimate visual check passed
 
 Owner confirms New Estimate service selector, pricing fields and deposit options display correctly on QA source 9802e55, version 45eaaab3-4601-4380-94f8-7fa2362af209. Visual only; no submission, calculation or payment execution claimed. [Receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461924086). Prior load and customer dialog checks retained. Formal 88/95, 9/10 unchanged.
