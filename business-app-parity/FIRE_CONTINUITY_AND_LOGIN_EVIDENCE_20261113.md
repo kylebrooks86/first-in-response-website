@@ -1,3 +1,9 @@
+## Dec 6 CST — Targeted hosted New Estimate visual check passed
+
+Owner confirms New Estimate service selector, pricing fields and deposit options display correctly on QA source 9802e55, version 45eaaab3-4601-4380-94f8-7fa2362af209. Visual only; no submission, calculation or payment execution claimed. [Receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461924086). Prior load and customer dialog checks retained. Formal 88/95, 9/10 unchanged.
+
+---
+
 ## Dec 6 CST — Targeted hosted New Customer dialog check accepted
 
 Owner confirms New Customer beside New Estimate on Today dashboard opens correctly with accessible dialog buttons on QA source 9802e55, serving version 45eaaab3-4601-4380-94f8-7fa2362af209. No save or estimate handoff execution claimed. [Owner receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461894317). No repeat of this visual check; formal 88/95, 9/10 unchanged.
