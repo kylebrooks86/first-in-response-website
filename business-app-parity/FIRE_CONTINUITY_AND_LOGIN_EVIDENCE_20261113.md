@@ -1,3 +1,11 @@
+## Dec 6 CST — Updated QA activation and initial hosted load verified
+
+Source label 9802e55, QA Worker fire-fullapp-qa-20261016 version 45eaaab3-4601-4380-94f8-7fa2362af209 independently read back at 100%, deployment created 17:38:45.450 UTC. Pinned Wrangler 4.92.0 resolved legacy_env error without sealed config edits. Owner confirms updated QA app loads correctly. Scope: initial hosted page load only, not independent authentication or comprehensive functional acceptance. Preserve prior rollback reference 9afa9c10-0982-440e-be6b-4ec72902b57c. No repeated upload/activation/readback. No migration in supplied commands, no Stripe or other environment changes authorized. Seven original Gate 10 rows remain, 88/95 and 9/10 unchanged. NEW LIVE DARK, Job #0001 reserved.
+
+[Deployment receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461851107) · [Owner load receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461874647).
+
+---
+
 ## Dec 4 CST — Promotion corrections private remote verified
 
 Owner Acer private main push fb8e2d7dfef0b303150e227f1818f952448a9b7c exact ls-remote equality confirmed, promotion correction three files 184 insertions/5 deletions; 173 passing scoped promotion assertions retained. Today header actual source still only NewEstimate; AddCustomer existing callback supports startEstimate. Next reuse existing dialog and preserve verified customer selection/estimate handoff; no new storage or endpoint. Mandatory final comprehensive audit retained #189. No deployment/payment/database changes; 88/95,9/10 unchanged.
