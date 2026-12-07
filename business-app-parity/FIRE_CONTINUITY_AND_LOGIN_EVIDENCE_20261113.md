@@ -1,3 +1,9 @@
+## Dec 6 CST — Codex STAGING 9802e55 upload and activation receipts reconciled
+
+Recovered existing tracker receipts, not new provider operations: [inactive upload](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7470867460) and [approved activation](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7471131208). Sealed STAGING manifest 285 files SHA256 0AED213609E204A7174467C239A9F4ECC748346920B7E5A14ADE69ACD78C4785, exact source 9802e55a65c7150b0b95c2e7230e19e78c07f2f2. Current reported STAGING version 665bfc56-60e9-444a-9aac-7e5173fa4cdf at 100% at 21:47 CST; predecessor 5c7455db-7ab6-43b4-9f5b-01306c5f8407 rollback reference. Codex reports 27-entry journal compatibility and all ten device-auth definitions matched, same D1 and three secret names, Stripe disabled, no R2, preview disabled in sealed config, pre/post anonymous home and customers Access 302. No migrations or other environment changes reported. Preserve prior receipts; do not repeat STAGING upload, activation or accepted schema checks. Authenticated changed-path parity remains open. Next target protected DR package, only after exact owner upload approval and applicable candidate/target compatibility; no public ingress or auth unblocking. NEW LIVE remains DARK and Job #0001 reserved. 88/95, 9/10 unchanged.
+
+---
+
 ## Dec 6 CST — Owner directs elimination of redundant manual testing
 
 Reuse all accepted prior evidence and today's verified QA activation/load/New Customer/New Estimate visual checks. Stop individual repetitive owner checks; reconcile existing evidence and use targeted automated regression only for material changes or truly uncovered release-critical requirements. No implied waiver of final audit or unverified functionality, no new deployment/payment consent. 88/95, 9/10 unchanged. [Owner direction](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7461933051).
