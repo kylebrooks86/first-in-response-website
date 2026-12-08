@@ -1,3 +1,9 @@
+## Dec 8 CST — mandatory premium design audit / post-release Toolbox boundary
+
+Owner-approved [permanent roadmap and audit directive](https://github.com/kylebrooks86/first-in-response-website/commit/a6b7040dac480287029d7d9fe623b7b54c71e225). Incorporate premium visual direction and all-screen, all-state desktop/tablet/mobile light/dark functional/visual/accessibility verification into the existing comprehensive [Issue #189](https://github.com/kylebrooks86/first-in-response-website/issues/189) audit, G10-03/G10-09. Unified reusable FIRE styling/tokens, professional hierarchy, purposeful color/icons, authentic logos, header/sidebar/Snapshot and customer-facing interfaces; historical entry included. Require actual rendered inspections, meaningful before/after, objective PASS/FAIL and exact-source evidence, retesting affected functionality; build alone is insufficient. Preserve existing approved layouts and all security/financial/data/recovery protections. Do not introduce paid services/R2. Toolbox functionality and floating header launcher are POST-RELEASE ONLY; recover newest original Field Calculator before integration and avoid duplication. No current Toolbox implementation or delay. Continue historical customer entry, header polish, outstanding security/Stripe TEST and core final audit. This is supplemental scope within existing rows, not an extra gate or release acceptance. Formal 88/95, 9/10; G10-03/06/07/08/09/10/12 open, NEW LIVE Job #0001 reserved. No migration, deployment, merge, payment or publication approval.
+
+---
+
 ## Nov30 18:18 CST — G10-02 scoped owner acceptance: 88/95, 9/10 gates
 Seven remaining: G10-03/06/07/08/09/10/12. NEW LIVE DARK; Job #0001 reserved. No further deployment authorized.
 
