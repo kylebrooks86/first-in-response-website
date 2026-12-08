@@ -1,3 +1,9 @@
+## Dec 8 CST — mounted workflow Acer TypeScript correction
+
+Owner applied mounted historical workflow patch on f17c877; actual full TypeScript stopped at three TS18046 unknown-row property accesses on one line in historical-local-review.ts. Prior isolated D1 stub defaulted generic rows to Record<string,unknown>, unlike actual Workers declaration; this is a review tooling limitation, not runtime evidence. Reopened exact patch and reconstructed source; add explicit runtime object/non-array row guard for customer and journal result arrays before inspecting exact name/id fields. No type suppression, no schema or auth relaxation. Corrected source strict TS PASS with updated D1 stub defaulting to unknown; actual route/native SQLite 15/15 PASS locally. Inline PowerShell exact-match edit of already-applied source, then full Acer TS, affected suite, build and mounted browser check; no reapply of original patch. Full Acer verification pending. No commit/deploy/migration/payment changes. Formal 88/95 unchanged.
+
+---
+
 ## Dec 8 CST — Acer f17c877 and 2f352c3 verified; mounted historical local workflow prepared
 
 Owner confirmed private local visual commit 2f352c3759784fe2d139c76ec47bf2997de54573 and encrypted rehearsal commit f17c877f4ed7a6b5311aeef11861b0bd26a1315b; native SQLite 20/20 PASS, two intended files, only prior buildinfo untracked. Prior 783 and 516 visual assertions retained. No push, hosted migration, deploy or payment change.
