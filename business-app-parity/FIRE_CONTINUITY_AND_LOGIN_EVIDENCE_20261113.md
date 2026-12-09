@@ -1,3 +1,9 @@
+## Dec 8 CST — review sealer empty queue configuration compatibility correction
+
+Acer sealer stopped at Unexpected binding: queues before copying package. Actual queue value not provided, so do not assume empty. Inspected exact original sealer SHA256 87cd22abdae409bc73bcb25bc1d952a4a149ec795c1a14181ed3418a80fe29e9; added specific queue validation permitting absent/null, empty array or object with only empty producers/consumers arrays. Rejects active bindings, malformed values and unknown keys; all other guards unchanged. Corrected script SHA256 4a985c356c67bb18e0f614db0399f4959e6821b3032eb086e4b61eded6be9591; actual Node syntax and 16/16 fixture checks PASS including empty generated queue object and five new negative cases. Inline exact-hash correction to downloaded local helper only, no application source changes or rebuild, no remote requests. Actual package still pending, stop if nonempty queue or another incompatibility. Preserve 7f26f3d0ab5b7ae94749991944d7a8507f6116f3, existing evidence and QA backup/authorization gates. Formal reported 88/95 unchanged.
+
+---
+
 ## Dec 8 CST — protected QA source committed; local review package sealing helper
 
 Owner confirms private local 7f26f3d0ab5b7ae94749991944d7a8507f6116f3 (Prepare protected QA historical release capability), only preexisting buildinfo untracked, no remote push/deployment/migration/payment changes. Original guarded PowerShell required full TS, four affected regression suites, build and compiled historical backup browser run before commit. Completion receipt supports passing required stages; individual detailed Acer counts not pasted, do not invent. Prior 120 isolated checks and 54 mounted evidence retained in original scope.
