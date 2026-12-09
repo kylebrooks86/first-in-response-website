@@ -1,3 +1,9 @@
+## Dec 8 CST — candidate backup UI capability JSON type correction
+
+Owner applied backup UI patch on da6ec6be612eadc73ea7bf9b0c9825997f547a33; full Acer TS stopped on five TS2339 property accesses in historical-candidate-backup-review.tsx line 14. Reopened exact supplied patch; correct capability() using explicit unknown response, non-null non-array object check and individual in-operator property narrowing. Retains exact five fields, literal values, private/no-store, 200 and redirect rejection. Extracted actual capability function with correction, strict tsc using fetch.json():Promise<unknown> PASS and 18/18 runtime response checks PASS (valid, malformed/missing/extra/wrong flags, 403, redirect, cache and JSON parse failures). This is isolated function evidence, not full mounted application acceptance. Previous isolated TS omitted full React semantic checks; do not claim full Acer TS until passed. Inline exact-source PowerShell correction; original patch already applied, do not reapply. Resume original two affected tests, full build and --historical-backup-review browser suite before committing exact 12 files. No hosted changes; formal 88/95, 9/10 unchanged.
+
+---
+
 ## Dec 8 CST — historical photo workflow verified; actual Business backup UI and route prepared
 
 Owner pasted complete receipts for private local commit da6ec6be612eadc73ea7bf9b0c9825997f547a33, seven intended files, 148 insertions/4 deletions. Full TS/build PASS, historical candidate photo pair 9/9, numbered pair 32/32, offline photo vault 115/115, protected photo ZIP 21/21 (177 affected regression executions), compiled native Workerd real-browser 42/42 PASS including actual device-vault save and original historical job association surviving profile reopening, zero external requests/client errors. Only known buildinfo untracked. No remote push, hosted deployment/migration or payment change. Preserve previous evidence.
