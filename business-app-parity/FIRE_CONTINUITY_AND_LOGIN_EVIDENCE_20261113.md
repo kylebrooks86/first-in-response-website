@@ -1,3 +1,9 @@
+## Dec 9 CST — release-first continuation; no redundant audit
+
+Owner explicitly questioned repeated testing and directed continuation. Preserve all prior accepted checks and scoped audit results. GitHub Issue #19, continuity and Issue #189 reviewed; latest recorded package remains 7f26f3d / 272 files, no later overnight private source receipt found in these records. Do not assume overnight Codex made no local changes. Obtain compact local HEAD/changed-file delta only if necessary before using existing sealed package. No rebuild/retest for unchanged source. Prioritize fresh pre-migration backup custody, exact QA migration/activation approval, targeted changed hosted paths, remaining Stripe TEST, parity and final release acceptance. Comprehensive audit means close previously identified coverage gaps, not rerun accepted screens or test matrices. No new test infrastructure absent a concrete release defect. Preserve NEW LIVE DARK and Job #0001, no paid services/R2, no hosted mutations without exact approval. Formal reported 88/95, 9/10 unchanged.
+
+---
+
 ## Dec 8 CST 22:29 — actual protected QA review package sealed
 
 Owner Acer V2 sealer succeeded; previous inline replacement mismatch superseded by complete V2 ZIP. Source 7f26f3d0ab5b7ae94749991944d7a8507f6116f3, 272 compiled files, manifest SHA256 4d0bd493b255fca3109ecac4a016dcdf19a78abe930e4d460e40bab3cd987289, prior config 7814a3434fb3841fd49f0a3410a3932ffab9409851ccd75e8d1c72e2210b11b6, proposed config 8a41a6d4dd3d28373169aa4923e0c200bf5c9f84fdac2d94bcf20d88d402c6b0, exact migration f9dcd1872226470e2d7c7f29e0ad78d0ec9417fc49e1d1cbff66072f0d78ed31. Package $HOME/FIRE-QA-HISTORY-REVIEW-7f26f3d-20261208-222956, deployable false. No remote requests, source changes, deployment, migrations or payments. No rebuild/resealing for unchanged bytes.
