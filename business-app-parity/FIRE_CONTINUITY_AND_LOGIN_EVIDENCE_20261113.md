@@ -1,3 +1,9 @@
+## Dec 8 CST — QA read-only preflight completion receipt; actual results pending
+
+Owner pasted only final closing bracket and QA READ-ONLY PREFLIGHT COMPLETE footer, reporting no source modifications, database writes, deployment, migrations or payment changes. Given preceding guarded command, query completion reported; actual schema, journal, serial and aggregate result array not included in message or current attachment list. Do not infer schema compatibility or repeat remote query. Obtain missing already-produced console JSON by copying existing output above footer; preserve 666c502297a6dc29eba3980edbcbe39ce46bb1a1 and prior local migration/backup/browser passes. No new authorization, source change or acceptance. Formal reported 88/95 unchanged.
+
+---
+
 ## Dec 8 CST — native local D1 migration PASS; next QA physical preflight
 
 Owner confirmed private local commit 666c502297a6dc29eba3980edbcbe39ce46bb1a1, one new 110-line script; exact native Wrangler local migration 7/7 PASS. Late SQL failure rolled back schema and journal; successful migration appended exactly once, preserved all original rows, auth, schema and serials, exact new empty history tables, physical candidate archive validation and high-water. Acer raw migration SHA256 f9dcd1872226470e2d7c7f29e0ad78d0ec9417fc49e1d1cbff66072f0d78ed31. Reconstructed review container LF copy differs in raw hash; Acer exact bytes are the execution reference, not reconstructed source. Only known buildinfo untracked; no remote push, hosted writes, deployment or payment changes. Retain local SQLite 15/15 and compiled history 54/54 evidence; no repeat unless changed.
