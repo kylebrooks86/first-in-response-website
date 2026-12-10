@@ -1,3 +1,11 @@
+## Dec 9 CST — corrected QA release package sealed, 274/274
+
+Dec 9 CST — owner Acer sealed corrected QA package from source 026aa6c93ac7288ca0d65f4fc4316e68092a235e, reusing successful compiled build #7572201499. Local package C:\Users\Kyleb\FIRE-RELEASE-LOCAL-SEALED-026aa6c\QA; 274/274 files verified; manifest SHA256 42158C7E7913843D9778CA59B99E00BEFF68A7BA873C6B8B5BD07F9A5D5B5501. Owner script reports QA database/config preserved, Stripe disabled, no R2, no rebuild/migration/deployment. Existing QA serving a0075c2 version 2c69c03e-dca2-49a2-879b-762b2b2c85c7 retained per prior evidence; fresh serving readback required immediately before authorized upload. Next obtain exact QA-only inactive upload permission, validate sealed manifest/files and immutable version, then separate activation approval; no other target changes. No repeat build or migration. Formal 88/95, 9/10 scoped gates unchanged; corrected code not yet hosted.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7572279111).
+
+---
+
 ## Dec 9 CST — final compatibility source compiled successfully on Acer
 
 Dec 9 CST — corrected private source 026aa6c93ac7288ca0d65f4fc4316e68092a235e successfully compiled on owner Acer via candidate npm.cmd run build. Owner receipt reports completed Vinext build, final SSR 451 modules transformed, build exit success, historical records/backup, dashboard, authentication, customer, estimate, invoice and Stripe routes present; informational unknown login route static classification, not a build error. No deploy, migration or payment changes. Reuse compiled output; no redundant build unless required by packaging tool or changed source. Previous local correction receipt #7572067178 retained. Next create exact-source sealed QA package with approved QA synthetic configuration, Stripe disabled, existing independent D1, no R2, preserve all ingress/auth and rollback; separately authorize upload/activation. Four currently deployed versions unchanged. Formal 88/95, 9/10 scoped gates; full compiled runtime/hosted parity, final access and payment authorization pending.
