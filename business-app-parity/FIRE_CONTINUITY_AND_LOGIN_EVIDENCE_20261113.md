@@ -1,3 +1,11 @@
+## Dec 9 CST 19:46 — final compatibility correction committed on Acer
+
+Dec 9 CST 19:46 — owner Acer successfully executed exact-byte correction installer: 23/23 original/replacement files verified, isolated branch work/fire-final-stripe-history-20261209 created, 23/23 staged files verified, actual commit 026aa6c93ac7288ca0d65f4fc4316e68092a235e, 23 files changed +250/-106, five new files. Prior patch application STOPs superseded; no further patch/source transfer needed. Existing deployed a0075c2 remains unchanged in all four targets; no deployment, migration, merge, push or payment change. Combined historical and Stripe correction locally committed, next compile exact source and perform targeted verification before separately authorized release. Private runtime source not published to public website repository. Formal 88/95 and 9/10 unchanged; G10-03 final parity and hosted acceptance not yet met.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7572067178).
+
+---
+
 ## Dec 9 CST — final correction Windows application recovery
 
 Dec 9 CST — second owner patch application STOP at cached compatibility check, all 18 existing changed files rejected; no branch or mutation. Archive inspection establishes all 18 original files have CRLF bytes, patch original blob IDs match those archive bytes; actual Acer committed blob normalization remains unverified. Prepared self-contained FIRE-apply-reviewed-correction.ps1 SHA256 3d89a471e87325a28920920307d8791b28d2d6e7320797d957125ff2df48a0c4, containing the existing reviewed 23 replacement files, not new functional changes. Preflights exact HEAD, clean tracked tree, original per-file raw/LF Git blob identities, no untracked overwrites, replacement hashes; stages directly using git hash-object and update-index, synchronizes literal paths, verifies and commits only isolated branch. Equivalent Git operations actually tested on three disposable raw CRLF, normalized LF (autocrlf true), and mixed baseline repos: each 23/23 exact committed blobs and clean tracked worktree. PowerShell wrapper itself not executed in Linux (pwsh unavailable); actual owner commit pending. No private runtime source uploaded to public repository; no hosted changes. Formal 88/95 unchanged.
