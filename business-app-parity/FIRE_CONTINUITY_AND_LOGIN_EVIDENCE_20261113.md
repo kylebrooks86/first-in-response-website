@@ -1,3 +1,11 @@
+## Dec 9 CST — exact login cooldown and recovery requirements reviewed
+
+Dec 9 CST — owner supplied exact deployed source 026aa6c93ac7288ca0d65f4fc4316e68092a235e rate limiter, passkey enrollment and login routes. Password limiter: five failures in 900-second window, 1800-second block; blocked login returns before password verification or failure recording. Passkey registration has separate 10 requests/900 seconds per owner subject; auth admission precedes reservation and password check. Both enrollment and recovery login require 24–128 character password plus verifyIndependentPassword. Quick auth disabled in active config, so ordinary recovery login does not call verifyAccessOwnerRequest; legacy error incorrectly labels QA on other environments. Enrollment passes configured FIRE_ACCESS_OWNER_EMAIL into authorizeOwnerPasskeyRequest; implementation not yet supplied, so identity mismatch remains possible, not proven. Next inspect exact owner-passkey-request and owner-auth validation, and optionally read aggregate cooldown from independent D1 without keys or credentials. No credential changes, clearing limits, new attempts or deployment authorized. Formal 88/95 unchanged.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7574462411).
+
+---
+
 ## Dec 9 CST — NEW LIVE owner device enrollment login blocker
 
 Dec 9 CST — owner reports successfully passing Cloudflare Access and reaching NEW LIVE secure-device enrollment UI, but recovery passphrase/PIN attempts fail; screenshot shows 'Too many sign-in attempts. Try again later.' Owner believes recovery passphrase is correct. Do not assume invalid credentials or exact cooldown from generic UI. Targeted read-only diagnosis against deployed source 026aa6c93ac7288ca0d65f4fc4316e68092a235e required: actual enrollment/recovery credential validation, rate-budget duration/key and identity admission. Existing personal Access identity differs from FIRE business owner-email binding; potential mismatch only, not established cause. No credential reset, rate-limit removal, policy changes or redeployment authorized. Preserve security, independent D1, historical eligibility, Stripe disabled, Job #0001. Prior anonymous ingress and deployment evidence accepted; do not repeat. Actual successful app session remains blocked.
