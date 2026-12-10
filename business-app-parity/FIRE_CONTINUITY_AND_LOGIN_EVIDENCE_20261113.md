@@ -1,3 +1,11 @@
+## Dec 9 CST — NEW LIVE Worker Access application coverage reviewed
+
+Dec 9 CST — owner Cloudflare NEW LIVE Access application screenshots at 9:01–9:02 PM confirm Worker scope fire-fullapp-new-live, type A Worker's production and preview URLs, no public path override patterns, one assigned Allow policy FIRE QA - Owner Only with one rule, default-deny policy semantics, browser rendering off, instant authentication and One Client authentication off. Existing policy details separately recorded #7573384436. Preview diagram reports No destinations assigned despite explicit Worker scope; do not infer effective enforcement from UI alone. Preserve existing shared policy; no new application/subscription or edits. Next exact approval for configuration-only candidate while DARK, followed by separately authorized protected workers.dev ingress and anonymous Access challenge verification before owner operational use. No public paths, preview URLs, Stripe changes or numbering consumption authorized. Formal 88/95 unchanged.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7573483982).
+
+---
+
 ## Dec 9 CST — existing NEW LIVE Access owner policy reviewed
 
 Dec 9 CST — owner Zero Trust policy screenshot at 8:57 PM confirms existing shared FIRE QA - Owner Only policy action Allow, single visible Emails include rule restricted to owner's personal Gmail (address intentionally omitted from public tracker), 12-hour policy session duration, global MFA override off, purpose justification off. No unrestricted include rule shown. Earlier Applications screenshot #7573351326 confirms NEW LIVE and DR association. Personal Access identity differs from configured business owner email; preserve both, verify actual authentication compatibility, do not modify shared policy. Screenshot does not establish absence of additional application-specific policies or effective anonymous denial. Next inspect NEW LIVE application destination and assigned policy list; retain disabled ingress until exact authorization. No provider changes. Formal 88/95 unchanged.
