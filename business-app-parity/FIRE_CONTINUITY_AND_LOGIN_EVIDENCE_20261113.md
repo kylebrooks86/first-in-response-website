@@ -1,3 +1,11 @@
+## Dec 9 CST — corrected QA inactive immutable version confirmed
+
+Dec 9 CST — corrected QA inactive immutable version identified from owner Wrangler 4.92.0 inventory: 6d6faa65-202b-4ca2-b2ea-a5d203ee551c, uploaded 2026-12-10T02:01:19.484Z, message FIRE final Stripe and historical compatibility 026aa6c. Exact source 026aa6c93ac7288ca0d65f4fc4316e68092a235e; prior verified 274-file manifest SHA256 42158C7E7913843D9778CA59B99E00BEFF68A7BA873C6B8B5BD07F9A5D5B5501. Existing serving 2c69c03e-dca2-49a2-879b-762b2b2c85c7 remains 100% and retained, earlier b247bc0b-15cc-4a4a-bbe9-361553e8b35a also listed. Prior partial receipt #7572348302 reconciled; no repeat upload, migration, build or activation. Uploaded version actual binding/secret names and effective preview protection not included in supplied inventory; verify before activation. Exact separate activation approval required. All other targets unchanged; formal 88/95 and 9/10.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7572391479).
+
+---
+
 ## Dec 9 CST — corrected QA release package sealed, 274/274
 
 Dec 9 CST — owner Acer sealed corrected QA package from source 026aa6c93ac7288ca0d65f4fc4316e68092a235e, reusing successful compiled build #7572201499. Local package C:\Users\Kyleb\FIRE-RELEASE-LOCAL-SEALED-026aa6c\QA; 274/274 files verified; manifest SHA256 42158C7E7913843D9778CA59B99E00BEFF68A7BA873C6B8B5BD07F9A5D5B5501. Owner script reports QA database/config preserved, Stripe disabled, no R2, no rebuild/migration/deployment. Existing QA serving a0075c2 version 2c69c03e-dca2-49a2-879b-762b2b2c85c7 retained per prior evidence; fresh serving readback required immediately before authorized upload. Next obtain exact QA-only inactive upload permission, validate sealed manifest/files and immutable version, then separate activation approval; no other target changes. No repeat build or migration. Formal 88/95, 9/10 scoped gates unchanged; corrected code not yet hosted.
