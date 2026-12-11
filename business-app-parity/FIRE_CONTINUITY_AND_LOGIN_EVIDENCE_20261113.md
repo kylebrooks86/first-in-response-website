@@ -1,3 +1,11 @@
+## Dec 11 CST — owner reports three-device trusted PIN enrollment
+
+Dec 11 CST — owner reports successful four-digit trusted PIN setup on all three devices (Acer, iPhone, iPad) on corrected NEW LIVE version 09cc7d08-24ce-4ab3-a137-3681a72730c0. Prior owner screenshot shows actual hosted simplified FIRE login reached via email Access authentication, native passkey and four-digit PIN options, no mandatory recovery passphrase visible. Cloudflare account login option previously denied; email option worked, do not repeat failed method. PIN setup owner-reported, no PIN values collected; separate fresh unlock on each device and dashboard/history rendering not explicitly confirmed. Next register and test native passkeys via Face ID on iPhone, Touch ID on iPad and Windows Hello fingerprint on Acer, preserve PIN fallback and existing enrolled devices; no reset or provider settings change requested. No business records created or numbering consumption reported. No rebuild, migration, deployment or other environment modifications. Formal 88/95, 9/10 unchanged pending original criteria.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7627595958).
+
+---
+
 ## Dec 11 CST — post-activation production Access challenge passed
 
 Dec 11 CST — owner post-activation cookie-free GET / and /dashboard both HTTP 302 with redirect to exact existing HTTPS Access team login endpoint, challenge True for both. No redirects followed or token/query/cookie evidence exposed. Anonymous production ingress challenge PASS within tested scope after corrected NEW LIVE 09cc7d08-24ce-4ab3-a137-3681a72730c0 activation #7627176912, source 3c945ca3bdc1c9452d7eac0510d609ae43e2d951. Existing owner-only policy evidence retained; no provider settings or D1 changes. Preview URL disabled per prior accepted configuration, not independently rechecked by these HTTP requests; authenticated nonowner denial and actual device enrollment not established. Next actual Acer owner sign-in with passkey or trusted four-digit PIN, verify dashboard and historical customer workspace without creating business records or consuming Job #0001. No repeat upload, activation, build or migration. Stripe disabled in reviewed version, rollback retained. Formal 88/95, 9/10 unchanged pending original criteria.
