@@ -1,3 +1,11 @@
+## Dec 11 CST — three-device biometric success and missing sign-out defect
+
+Dec 11 CST — owner confirms iPhone Face ID, iPad Touch ID and Acer fingerprint working on active NEW LIVE 09cc7d08-24ce-4ab3-a137-3681a72730c0 / source 3c945ca3bdc1c9452d7eac0510d609ae43e2d951; prior three-device PIN enrollment retained. No repeat biometric enrollment/testing absent relevant change. Owner reports no accessible sign-out. Local git grep confirms existing candidate/app/api/auth/logout/route.ts and ownerSignOutPath, but candidate/app/owner-account.tsx line 22 restricts visible sign-out to QA or DOOMSDAY. Existing layout.tsx is navigation inspection target. Fix within existing G10-03/09 functional scope, preserve trusted device cookies/passkeys, Cloudflare session/protection, independent D1, numbering and Stripe disabled. Inspect existing logout route semantics and shared navigation before source change; no deployment authorized. Dashboard/history acceptance and separate PIN re-unlock not explicitly established. Formal 88/95 and 9/10 unchanged.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7628122452).
+
+---
+
 ## Dec 11 CST — owner reports three-device trusted PIN enrollment
 
 Dec 11 CST — owner reports successful four-digit trusted PIN setup on all three devices (Acer, iPhone, iPad) on corrected NEW LIVE version 09cc7d08-24ce-4ab3-a137-3681a72730c0. Prior owner screenshot shows actual hosted simplified FIRE login reached via email Access authentication, native passkey and four-digit PIN options, no mandatory recovery passphrase visible. Cloudflare account login option previously denied; email option worked, do not repeat failed method. PIN setup owner-reported, no PIN values collected; separate fresh unlock on each device and dashboard/history rendering not explicitly confirmed. Next register and test native passkeys via Face ID on iPhone, Touch ID on iPad and Windows Hello fingerprint on Acer, preserve PIN fallback and existing enrolled devices; no reset or provider settings change requested. No business records created or numbering consumption reported. No rebuild, migration, deployment or other environment modifications. Formal 88/95, 9/10 unchanged pending original criteria.
