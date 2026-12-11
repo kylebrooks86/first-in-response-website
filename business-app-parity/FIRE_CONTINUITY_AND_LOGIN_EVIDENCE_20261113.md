@@ -1,3 +1,11 @@
+## Dec 11 CST — signed enrollment 22/22 and local source commit
+
+Dec 11 CST — actual local new signed enrollment tests 22/22 PASS against synthetic SQLite and real signed RSA assertions via actual source routes; valid owner, missing/wrong email/audience/issuer, expired/forged/cross-origin, disabled/missing config, unauthorized passkey/PIN enrollment, real registration challenge, password-free trusted PIN enrollment, no-cookie denial, registered PIN login, valid bound session, revoke-all and session invalidation. Existing full compile and regression results retained. Owner confirms local commit 3c945ca3bdc1c9452d7eac0510d609ae43e2d951 on work/fire-simple-owner-auth-20261211 (11 files +469/-36 including test). Untracked .wrangler/, candidate/db/review-only/0031_historical_job_details.sql and candidate/tsconfig.tsbuildinfo excluded; do not apply 0031. New mode remains OFF pending exact provider identity configuration, fresh-proof/replay risk review, actual biometric/browser acceptance and authorized release. No hosted changes. No Codex/Work; PowerShell copy/paste only. 88/95 accepted unchanged, Job #0001 reserved.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7624299034).
+
+---
+
 ## Dec 11 CST — local auth interface and compiled build receipt
 
 Dec 11 CST — owner terminal confirms local authentication correction on work/fire-simple-owner-auth-20261211, deployed base 026aa6c93ac7288ca0d65f4fc4316e68092a235e: 10 files, 121 insertions/36 deletions; conditional passphrase-free UI and PIN session handoff applied, TypeScript noEmit PASS, trusted-device audit PASS, passkey challenge/enrollment audit PASS, passkey DB session/revocation audit PASS, Vinext complete compiled build PASS (451 SSR modules). Existing signed Access test outcome not shown in supplied excerpt; new mode-specific end-to-end security tests not yet proven. No Cloudflare/D1/deployment changes. Source not yet committed; next verify signed fresh enrollment assertion, origin, wrong audience/identity, expiration and fail-closed configuration and actual new route integration before enabling. Preserve existing Access policy and per-environment owner subject; no Codex/Work referrals or file attachments. 88/95 accepted, 9/10 gates, Job #0001 reserved.
