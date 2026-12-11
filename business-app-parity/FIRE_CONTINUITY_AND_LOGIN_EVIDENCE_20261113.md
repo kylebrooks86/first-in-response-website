@@ -1,3 +1,11 @@
+## Dec 11 CST — existing Access enrollment identity configuration confirmed
+
+Dec 11 CST — owner screenshots confirm existing NEW LIVE Access application AUD tag and existing Zero Trust team domain (Manage your App Launcher). Exact identifiers available in private conversation evidence; intentionally not republished in public tracker. Existing personal owner identity and business-email subject kept separate. No changes to Access settings, token revocation, policies, or global MFA. Corrected local source 3c945ca3bdc1c9452d7eac0510d609ae43e2d951, 22/22 synthetic tests retained. Prepare separate local review config using four enrollment variables only, preserve existing protected production ingress, preview disabled, independent DB, Stripe disabled, rollback and Job #0001. Before activation address assertion freshness/replay limitations and real-device acceptance; no provider writes authorized. No Codex or Work required. Formal 88/95 unchanged.
+
+[Issue receipt](https://github.com/kylebrooks86/first-in-response-website/issues/19#issuecomment-7624878501).
+
+---
+
 ## Dec 11 CST — signed enrollment 22/22 and local source commit
 
 Dec 11 CST — actual local new signed enrollment tests 22/22 PASS against synthetic SQLite and real signed RSA assertions via actual source routes; valid owner, missing/wrong email/audience/issuer, expired/forged/cross-origin, disabled/missing config, unauthorized passkey/PIN enrollment, real registration challenge, password-free trusted PIN enrollment, no-cookie denial, registered PIN login, valid bound session, revoke-all and session invalidation. Existing full compile and regression results retained. Owner confirms local commit 3c945ca3bdc1c9452d7eac0510d609ae43e2d951 on work/fire-simple-owner-auth-20261211 (11 files +469/-36 including test). Untracked .wrangler/, candidate/db/review-only/0031_historical_job_details.sql and candidate/tsconfig.tsbuildinfo excluded; do not apply 0031. New mode remains OFF pending exact provider identity configuration, fresh-proof/replay risk review, actual biometric/browser acceptance and authorized release. No hosted changes. No Codex/Work; PowerShell copy/paste only. 88/95 accepted unchanged, Job #0001 reserved.
