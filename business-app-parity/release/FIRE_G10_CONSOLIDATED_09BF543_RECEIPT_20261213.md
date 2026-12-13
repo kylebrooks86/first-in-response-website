@@ -20,3 +20,17 @@ Owner reports STAGING Access one-time email not arriving. Stop repeated sign-in 
 ## Owner device acceptance and exact delta
 
 Dec 13 17:03 CST: owner explicitly confirms all four targeted iPhone QA checks after historical navigation repair: Back/Home, no top blur/dimming, correctly positioned clear theme toggle, usable entry form. Reuse, no repeat. Source delta 90c0c17..09bf543: one commit, eight files (six presentation/workflow components and two browser/audit scripts), 165 insertions/17 deletions; no security/financial path names in filtered output. Browser test additions exercise theme preserving draft, sticky controls at 320/390/820 px, cancelled exit preserving draft, confirmed exit not creating a job, customer-directory and originating-profile return, Home dashboard. Earlier 25/25 local results and four-device owner claims remain scoped; no independent full audit or fresh STAGING login. DR rollback identifier matches previous continuity active DR version fdab0d52-f9a8-4b77-bf08-49b8c0d9670e; no discrepancy between these two records. No new provider operation. Formal 90/95 unchanged. Remaining G10-03/08/09/10/12.
+
+## Owner decision — reserve first genuine job
+
+Dec 13: owner explicitly confirms no genuine new customer job is currently available; preserve Job #0001 for later and finish all other possible requirements. G10-08 clean-start subproof retained, genuine workflow deferred, original criterion remains open. Do not create synthetic LIVE records or treat this as final GO, routing, Stripe, deployment, or merge approval.
+
+## Release decision worksheet (preliminary, not final seal)
+
+- G10-03: identical compiled application packages, independent configurations/databases, prior scoped four-target and owner walkthrough evidence, current QA repair acceptance. Fresh authenticated STAGING blocked by email; full interactive DR/NEW LIVE parity not established. Preserve protected ingress; no public exposure to obtain evidence.
+- G10-08: eight clean counts confirmed; first genuine workflow deferred by owner. No further clean-start queries absent change.
+- G10-09: 25/25 local targeted browser checks, 4/4 owner iPhone QA, 12/12 current anonymous HTTP protection, prior enrolled device and authenticated NEW LIVE reads. Prior positive Stripe TEST deposit/balance/tip/refunds and sandbox reconciliation retained (Dec 4, #7432324558, #7432279461, #7432296989); no repeat transactions. Negative-signature/replay and comprehensive authenticated cross-customer evidence not established by these receipts; no claim of full security acceptance. Stripe remains disabled on four release targets. No new message or payment operation authorized.
+- G10-10: final version-bound GO and rollback acceptance not granted. Candidate NEW LIVE ae3d205e-2335-4b8b-8d8e-effef4247f22; rollback e153de90-5dd3-4bc2-b102-4046c5f13fc0. No rollback operation authorized.
+- G10-12: source/version/rollback/owner acceptance and ingress receipts consolidated here; final backup custody references and residual parity/security disposition required. Master Issue #19 comments capped and body exceeds safe append size; continuity is authoritative continuation, not closure. No zero-known-P0/P1 certification or formal closure without evidence.
+
+Formal 90/95, 9/10. No new runtime changes. Next evidence action: recover existing archived final security/parity and backup results, not repeat accepted tests. If genuine uncovered requirement remains, perform only that targeted check with required permissions.
