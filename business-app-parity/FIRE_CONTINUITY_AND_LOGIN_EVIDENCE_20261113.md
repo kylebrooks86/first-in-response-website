@@ -1,3 +1,7 @@
+## Dec 13 — owner defers genuine Job #0001, continue all other release work
+
+Owner has no new genuine customer job now and explicitly directs reservation of Job #0001 and completion of all other possible release requirements. [Updated release decision worksheet](release/FIRE_G10_CONSOLIDATED_09BF543_RECEIPT_20261213.md). G10-08 clean-start evidence retained; genuine workflow remains open without synthetic LIVE records. This is not final GO or permission for routing, payment, deployment, merge or restore. Formal 90/95, 9/10. No repeat checks solely because first job deferred.
+
 ## Dec 13 17:03 CST — final 09bf543 targeted device acceptance and protected rollout receipt
 
 [Consolidated evidence](release/FIRE_G10_CONSOLIDATED_09BF543_RECEIPT_20261213.md) supersedes older serving-version statements below. Owner confirms all four targeted iPhone QA checks after historical navigation repair; 25/25 earlier local browser checks and source delta reviewed. Four deployments active, URL controls verified, NEW LIVE clean start and Job #0001 reserved, 12/12 scoped anonymous security checks passed. STAGING email delivery unresolved; do not repeat sign-in or disable Access. Issue #19 comment limit reached; retain future receipts in linked release evidence. No new provider action, no formal gate closure, 90/95 and 9/10 unchanged; G10-03/08/09/10/12 open. No synthetic LIVE records. Preserve Stripe disabled and no paid services; optional Toolbox deferred.
