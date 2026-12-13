@@ -1,3 +1,25 @@
+## December 13 — original historical job details verified in the compiled application
+
+The local build at bb4258b787dc631e771219f95fd5b1f6fcb302b3 stores the original service date, property address, historical discount, estimate reference, invoice reference, original job reference and private customer notes. Existing requests retain their original save identifiers and retries. The upgraded form appears only when the owner route confirms the matching reviewed schema and journal. The review-only SQL is separate from the application upload.
+
+The production build and TypeScript passed. Local Chrome and Workerd passed 11 mounted workflow checks. A synthetic $150 job less a $12.34 original discount returned $137.66. All seven fields appeared on the customer profile at 390px and 1366px. There were zero external browser requests and zero uncaught client errors. Native SQLite passed 32/32 route-adapter scenarios and 16/16 encrypted-file restore scenarios, including all seven fields restored to an independent template and job high-water zero. An earlier unmatched physical schema was correctly refused. No hosted writes took place.
+
+Local source commits in order:
+- 8b0579cc49e46f182239a464da2f804c9ee61cb2 — original-detail recovery integrity (30/30).
+- 6dc58c8e344f42851daf19867ab3b92b30ecac20 — atomic historical save and original discounts (21/21).
+- e321dbbbb46a99bb27534c5a484ebed5be3466b2 — retry confirmation after schema upgrade (27/27 owner-handler checks).
+- 4d7310703d97decdf31438bf7eea85811262e281 — owner form, customer profile and historical directory.
+- bb4258b787dc631e771219f95fd5b1f6fcb302b3 — encrypted recovery and physical schema readiness.
+- 58cfd62f9629e7726d48e29c32db6c3ccb8f8852 — test-only compiled browser regression.
+
+New local packages are under C:\Users\Kyleb\FIRE-RELEASE-LOCAL-bb4258b. Each target has 276 verified files and passed Wrangler 4.92.0 deploy --dry-run. The four packages share 275 application files. Each environment's server/wrangler.json is byte-identical to its previous seal. SHA-256 of RELEASE-MANIFEST.json:
+- QA B25CAD9A9170B9E1D1F99248001037A14F120BDF5F7A15016D3FF55B160CA90E
+- STAGING 6FEAACB07AFE048508F5A36BF0BE6F240FE5B1C97983ED1A8D47D5DF460D085F
+- DR 4C86446C5FA89819CE99D3E50737F00CEE61657DCD1702F813786EF9AE29C90B
+- NEW-LIVE 4E51D080E18874FFDA18D9D26FF56598A1519AAC5468D15FA896C6254713FF45
+
+Formal tracker remains 88/95 requirements (92.6%) and 9/10 gates. The remaining scope includes audited corrections to previously saved historical receipts, hosted interactive and device evidence under G10-03/G10-09, and final owner acceptance. The original-details release evidence covers local operation, including Job # isolation. The build does not automatically migrate any target. The next hosted operation requires exact authorization for the inactive QA upload of bb4258b at the above checksum. Recheck target and current rollback version before upload, read back the resulting UUID and unchanged traffic, and obtain separate approval for traffic or any database operation. NEW LIVE remains DARK. No production job number was allocated.
+
 ## December 13 — historical job persistence and recovery
 
 Three local source commits on work/fire-simple-owner-auth-20261211 cover recovery integrity (8b0579cc49e46f182239a464da2f804c9ee61cb2), atomic original-detail saves (6dc58c8e344f42851daf19867ab3b92b30ecac20), and save confirmation after a local schema upgrade (e321dbbbb46a99bb27534c5a484ebed5be3466b2). Disposable SQLite suites passed 30/30 integrity, 21/21 persistence and 27/27 owner-handler scenarios. TypeScript passed. The new cases verify original discounts, receipt replay, transaction rollback, legacy save confirmation and rejection of inconsistent stored totals. Permanent job allocation stayed untouched. Handler tests use synthetic authorization and readiness.
