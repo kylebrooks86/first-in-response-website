@@ -1,3 +1,7 @@
+## Dec 13 — dedicated production Stripe webhook created
+
+Owner-authorized NEW LIVE webhook we_1UmNqj9GAqxoYbIoW4A0H1G3 created and full-list readback verified six exact events; old endpoint unchanged. No signing secret recorded. Stripe app runtime remains disabled; delivery success not yet verified. Next least-privilege key and credential staging/activation rollback plan. No repeat webhook creation or sandbox tests. See [receipt](release/FIRE_G10_CONSOLIDATED_09BF543_RECEIPT_20261213.md). Formal 90/95, 9/10; Job #0001 reserved.
+
 ## Dec 13 19:09 CST — NEW LIVE customer ingress verified
 
 Ten exact owner-authorized public overrides active; owner-only policy unchanged; 24/24 targeted checks passed, propagation 4s. See [consolidated receipt](release/FIRE_G10_CONSOLIDATED_09BF543_RECEIPT_20261213.md). Stripe disabled, Job #0001 reserved. Next production Stripe credential/webhook preparation; no repeat ingress or sandbox tests without changed scope. Formal 90/95, 9/10 unchanged.
