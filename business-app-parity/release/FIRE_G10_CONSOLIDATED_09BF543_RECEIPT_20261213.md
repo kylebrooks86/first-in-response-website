@@ -90,3 +90,7 @@ Four Access applications returned, distinct Worker destinations, no overlapping 
 ## Invalid-link verification source evidence
 
 Owner Acer source output: app/estimate/[token]/page.tsx lines 59–60 parameterized share_token lookup and missing row renders h1 Estimate not found; app/invoice/[token]/page.tsx lines 66–67 missing row renders h1 Invoice not found. Both show Please check the link or contact First In Response Exteriors. Refund-ledger missing branches separately render temporarily unavailable; these are not successful missing-token verification. Correct hosted probes must inspect actual error heading, not require HTTP404. No changes made. Prior retry authorization consumed; no further PUT without exact renewed approval.
+
+## Corrected retry authorization — Dec 13
+
+Owner explicitly authorizes same ten previously approved NEW LIVE public path overrides, field-by-field verification, up to 90 seconds propagation, actual invalid-link error headings and preservation of configuration differences before rollback. Preserve all existing owner authentication, security policies, independent DBs, disabled previews, Stripe disabled, Job #0001. No extra paths, other environments, deployments, migrations, paid services, R2 or financial transactions. Authorization received; execution not yet evidenced.
